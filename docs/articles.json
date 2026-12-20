@@ -1,6 +1,1183 @@
 {
- "updated": "2026-12-19T00:56:41+00:00",
+ "updated": "2026-12-20T00:13:26+00:00",
  "articles": [
+  {
+   "id": "8daf0e2a13530b67",
+   "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
+   "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-20T00:00:06+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국의 어린이들은 삶의 조언을 얻기 위해 AI에 눈을 돌리고 있습니다. 믿을 수 있나요?",
+   "summary": [
+    "112 긴급전화로 접수된 문자 메시지에는 아동학대 의심 신고가 접수됐다. 범죄 혐의는? 아들에게 김치를 먹여주길 바라는 엄마. 경찰은 남학생의 메시지에 힘입어 서울 자택을 방문했으나 조사 결과 학대 흔적은 발견되지 않았다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8daf0e2a13530b67",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "12f5f8b4c250fc52",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ma2ZiajBJeGREckt2VmViNU1UM3k3YjVjWl9aalZGQUM0clVkM3gxSG1LRzlGUTRLZUE3YnFpQ2tBTTBldzhnRVVVNUpjVEJTOEl2WkNmOFNGdzBJa0hfYw?oc=5",
+   "title": "异域采风录｜20多年前韩国人觉得一个人吃饭很尴尬，为什么现在不“尬”了？",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-19T23:44:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "외국의 수집품 기록｜20여년 전, 한국인들은 혼자 밥을 먹는 것이 어색하다고 느꼈습니다. 이제 더 이상 \"어색하지\" 않은 이유는 무엇입니까?",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "12f5f8b4c250fc52",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "da7d2fb0066d91b6",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OQ2phek8yeU9XQTNxT2ZOYkR4VjljT3YzX0s3N1B5Z1ZFNjhmdDdqVWxYUThyb2FRTjR3ci04VGxMRTQyUU5DN19nc2lyODFlbGptQjMzZE5aa29IOFVpdlRpYTdZZXZxWW1pdS1lMWZOcTlU?oc=5",
+   "title": "今季巨人でプレーしたマタ、韓国サムスンと1年1億4400万円で契約と現地メディア",
+   "source": "朝日・日刊スポーツ",
+   "country": "JP",
+   "published": "2026-12-19T23:19:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "이번 시즌 거인으로 플레이한 마타, 한국 삼성과 1년 1억 4400만엔으로 계약과 현지 미디어",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "da7d2fb0066d91b6",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "600de470f399222a",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpanZmamMxY3F6ZFFEczIwYl9MTkJhQU0tWldIMklUMExCb2lZc2taUmY4bU5FVHdUa2gxRURBVS0yeVBKTElnQmFCOW8tam56U1pyZy0ycjlvWXRnaGR0RkVwZkZZYTQ?oc=5",
+   "title": "全国少年少女草サッカー大会、静岡で開幕、県勢も活躍 韓国からも [静岡県]",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-19T21:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "전국 소년 소녀 풀 축구 대회, 시즈오카에서 개막, 현세도 활약 한국에서도 [시즈오카현]",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "600de470f399222a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "b03ffc59689b6108",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclBvZDhDb3ptWjFrajZldzVQN1cwQkR4V1lHdTJSdW9UYmdpajZHdmgzUlJ2RTFBdlA4dURnaXNEaVRIZFFyS2JrYkV5S0tyRlhrUEI5WUhiU0swU0kyU1ZFSm9Da2dFaHY3YU1KUDdGUjRYNXVGMVdWaWF1elY5QWFGWWpHWDYwTWhPdTZlR1QwVi1tSENqVmN0NW1XaExHLWZab1ZrYVFZMUxrV3JtUw?oc=5",
+   "title": "Iraq Lures Big Oil, Trump Threatens Korean Troop Withdrawal, More",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T20:05:25+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "이라크는 거대 석유를 유혹하고, 트럼프는 한국군 철수를 위협한다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cf49de4329ab6278",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 3)"
+  },
+  {
+   "id": "317837025faa401d",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VZjh6MktZbS1zajIyeURER25vSHlTYk9rN3pPME5MRWJVNUFPTTNfbzVkU1JHcEdOSTljeV9mYU5HWVNXSG84ZDZ1QmJUOWtEZDBocjVJQ1dCSHJCc1g5UDBR?oc=5",
+   "title": "韓国、米投資圧力に直面 首脳会談 半導体など協議へ",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-19T20:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국, 미투자압력에 직면 정상회담 반도체 등 협의에",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "317837025faa401d",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "f019cb28bb589131",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3ZXUyT1pOdm9jWjNtbWJOT01kT3RsRkttTFhsbUQtUTBHRzRNd2FuMnh4eUFwTWlFV0E5a0RqendJSHk0VHpFVERIbGV4ajVYaFdaSmYxTVdJN1BT?oc=5",
+   "title": "「在韓米軍、合意ないと撤退」 トランプ氏、駐留経費巡り不満",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-19T20:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "「주한미군, 합의하지 않으면 철퇴」 트럼프씨, 주류 경비 순회 불만",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "f5d792f364935cda",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSWUYxeXdJb19KR0t6dks2SVBCWk1kZEppVXpucXlPY2VpbzNQVWZ2ZEhaVldRdEwwa256T2FDY3pBcjMyRjk5RGl5VVhPRzM4QWw1VEttZHg0dnJRdHc?oc=5",
+   "title": "Seog-U Hong, Korea Circuit Co: Profile and Biography",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T19:36:19+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "홍석우, 코리아서킷주식회사: 프로필 및 약력",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "698ac2a2ad288148",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (미국 2)"
+  },
+  {
+   "id": "414355eb16692885",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGlta2pmaV9HNWpRc1pwVkVhblNEZWJwWTRvMkJfZVdraVhOX1U5YlBxcFpobVhDS3djNkVhRDRabTR0NVhQQnZNWmNJT2VKVFkwRnRxSzVGVnhOMkdXLUljSE84MmFmMEhzZnVkTHJyblVITUxEX2JmNGh2b3dIRHhfWVpSd0F0T3VvRjhNcjdjOEsxZ2Z2Z2lBbnFFM0hBZ1BzTlBrcmRmZGcxemc?oc=5",
+   "title": "Iraq Tempts Exxon, Chevron With Oil Riches, Trump Warns S. Korea",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T17:45:27+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "이라크, 석유부자로 엑슨·셰브론 유혹…트럼프, 한국에 경고",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cf49de4329ab6278",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 3)"
+  },
+  {
+   "id": "698ac2a2ad288148",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04bHgtMWRqai1Ra05pT0VHdjJYWXBPTjFiUmdrTldqNmo1Z1VuLXRKb1A0VmQtdklqc2pIR0NSRFltSmZXZm1QUW9uOGpONUEwT0pyenFWQkM5bUZkdmc?oc=5",
+   "title": "Hwan-Jae Lee, Korea Circuit Co: Profile and Biography",
+   "source": "Bloomberg",
+   "country": "US",
+   "published": "2026-12-19T16:56:42+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "이환재, 코리아서킷주식회사: 프로필 및 약력",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "698ac2a2ad288148",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (미국 2)"
+  },
+  {
+   "id": "cf49de4329ab6278",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlNFZWY3ZG5ZUUVzM0cwV1pseDdtS2dfcElhTWtlWnRVZUgtUXM5UF93QTZoU1RfemxvNGxmLV9TMmZNUUtVZEN1LTlsUTdEbDZwTzJWRHNYZkJ6TnVGdndlbXFqZVRQSW81d3lIY3g4SThyV1RJdXhzOGlmZHFVZFVzc2xNbW1iQVI2Y3lvVXljRWFwc053bTF0Tl8wOFhsVnlkZFA2UlZNcmM5blgw?oc=5",
+   "title": "Trump Threatens Korean Troop Withdrawl, Iraq Lures Big Oil, More",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T16:46:10+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프는 한국군 철수를 위협하고, 이라크는 대규모 석유를 유혹하는 등",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cf49de4329ab6278",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 3)"
+  },
+  {
+   "id": "9783a28279956304",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbFg5YmNzajY4R0hRUlJlU2lPdmJZeXBBZXl5LVRhYk9JWVp1d3RUd0pvdTJxTVdCX2Mwb2dYMzdqMC1YQ1JPUVFLQzNwbmxkejB6QkJZX0Y4MURUbnJZRHlSZVF1MGlsZGpUN1hWS1hCRjJ4dVZENlFGVUxSaV9fYXJYNHNteV9JRTd1dDhtYU5uV3ZmSm1McHhtS3N5cGhDLUV5NGRwMjk2UlBRS1E?oc=5",
+   "title": "Trump Threatens S. Korea Over Trade, US Marines Heading to Cuba",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T14:37:17+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프, 한국 무역 위협, 미 해병대 쿠바로 향한다",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "f30fd192021f6b2d",
+   "url": "https://e.vnexpress.net/news/news/south-korean-tourist-slips-off-cliff-edge-trail-while-taking-photos-in-vietnam-5158027.html",
+   "title": "South Korean tourist slips off cliff-edge trail while taking photos in Vietnam",
+   "source": "VnExpress International",
+   "country": "VN",
+   "published": "2026-12-19T14:24:49+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국인 관광객, 베트남에서 사진 찍다 절벽 끝 산책로에서 미끄러져",
+   "summary": [
+    "한국인 관광객(50)이 지난 토요일 베트남 중부에서 사진을 찍다가 절벽 가장자리 근처 산책로에서 떨어졌고, 그의 관광단이 그를 수색했다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "f30fd192021f6b2d",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "e8bb7165cb5f2d2f",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR01SRWRyVWRid2xUWkxlMHJEQXluUkItMmozelBwWFJpUmRtZlhyc1pjcUkzT0E1R1ZWT256bDQwVklOWHp1YkozVW91bmRBdnVIay1TN2ZWRElxbUVPWnhDN3ZIRmZVdzU4eW9xYXZBOUp5cGZWRTZEZWtYdDdqOHl5X1ZDWXJhSmhlVkZ2Sk9DLW81SmphRzFDV1cyd2dBbG9LbFd6SmhoeHZfbWRkbHlUUmdoZw?oc=5",
+   "title": "Đề xuất thành lập trường quốc tế Hàn Quốc tại Đà Nẵng, khai giảng năm 2028",
+   "source": "Báo Tuổi Trẻ",
+   "country": "VN",
+   "published": "2026-12-19T13:33:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "다낭에 한국국제학교 설립 제안, 2028년 개교",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "e8bb7165cb5f2d2f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "d057c51e919871ff",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vQ1RrS1Zzbkk0NThvQmxab0VWWGlZVDlmbXBtbkptaVV3dFdTdE5pcGd4dFdrUEZmWHNaczRmT05YTjJwWjBnNWFvNFJGWlMxRWxudWFWOWFaMFlqLTBDVHdSWUkzMkFWLW5DNEd2enFGUmFJUWc?oc=5",
+   "title": "[中国新闻]美总统暗示韩国应承担更多驻韩美军费用",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-19T13:28:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "[차이나뉴스] 미 대통령, 주한미군 비용 한국이 더 부담해야 한다고 암시",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "4ac53e12c6b3b546",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXNRSVpuM0twT3g3MjBvYjY0ZTV3cmh2OEVPckRiU1ZWYVdkdWJpamFOaC1XM1VsRy1rbHZfYUNrcU83eU9CSGZNMVJhLWtUdER1bmluSm5TNHZaNjZYM0YxZ3Z5Q1YxODFHS2J5R1czX3RVMVJuMXpnTXFmLVdaX1FkOEVWNFJIdXVOeU1VQVhwNkFwak1FUlM5YmxZVnR1d1lKNDRwaUV0UmNPMXFLeTkxSkg?oc=5",
+   "title": "Báo Hàn Quốc nêu lý do HLV Kim Sang Sik thành công ở Việt Nam",
+   "source": "Báo Dân trí",
+   "country": "VN",
+   "published": "2026-12-19T13:27:15+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국 신문은 김상식 감독이 베트남에서 성공한 이유를 밝혔다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a170b961bfcaba9e",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (베트남 2)"
+  },
+  {
+   "id": "8b9c830c95addc4e",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHVBT1NPbmJCVmRib1FGckxJbWZTbl9LTnFSWFkxel9vR1EzMzY5QUVDWUx2MnJLSUxmbnFqYmRkLU5tZ3ZlUEdtYmxBSWVneGY4QndCQUdDY18tRlYxWjFqTTlETDRfNjZoTWVZQmNvMjdyTTMxYTVNajhwb2h4TVZ3V2gzbEhfdXc?oc=5",
+   "title": "Du khách Hàn Quốc ngã xuống vực ở Lầu Ông Hoàng",
+   "source": "VnExpress",
+   "country": "VN",
+   "published": "2026-12-19T13:03:23+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국인 관광객 라우옹호앙 절벽 아래로 추락",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8b9c830c95addc4e",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "84e0f131bfdcd9dc",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYjNLSEZjcHJ2VUhjTDg2NjVIS3BFaFBreDk2LW5ibnZELUQ0MXgzVWNjNEs1U0VpN25qVTVpZjV6T3loVDhLaVY5endJTzllTGRqZkp6YVlFbWhsNFk2aUFXekJSTE1TMmFZZlRfTkNBaFl6eXFlZDJ3WTMyR1VIWVBnTUY2TmNzWW04a0JwQTItY2lIREYzRGZEajdCbWRQSVp0VTBaZzBkWnlreEE?oc=5",
+   "title": "US Sending Marines to Cuba, Trump Pushes S. Korea on Trade, More",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T12:41:59+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "미국, 쿠바에 해병대 파병…트럼프, 한국에 무역 압박…",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "45dddf56f8aabfea",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSU3R4M25aRWdfNHlUbW5xRE1SeHpIZmtNcEI0Mkd4T3huNVZ1VXFDTGNTU0doWGhXQWlpSmdxMXgySFFsTE51OEtuYmVPUjJ1ZjFlenRSYk9Rc3cxN3hpd3pva3FsRVJP?oc=5",
+   "title": "韩国召见日方外交人员 抗议日本新版安保文件不当主张",
+   "source": "人民视频",
+   "country": "CN",
+   "published": "2026-12-19T12:26:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국, 일본의 새 안보문서의 부적절한 주장에 항의하기 위해 일본 외교관 소환",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "feb4167e25e5f0c5",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (중국 2)"
+  },
+  {
+   "id": "19701a7f643e2787",
+   "url": "https://e.vnexpress.net/news/news/education/student-who-once-dropped-to-class-s-bottom-group-aces-south-korea-s-university-entrance-exam-5157919.html",
+   "title": "Student who once dropped to class's bottom group aces South Korea's university entrance exam",
+   "source": "VnExpress International",
+   "country": "VN",
+   "published": "2026-12-19T12:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한때 최하위였던 학생이 한국 대학 입시에서 에이스를 차지했다.",
+   "summary": [
+    "한때 중학교 성적이 최하위였던 한국 학생이 세 번째 대학 입시에서 만점을 얻기 위해 거듭된 좌절을 극복했다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "19701a7f643e2787",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "feb4167e25e5f0c5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fblNOOEVaQlVzMHcxd1VrRS1CNzZINDY0MHBkWHRlbEx6NFpfeW45VXplWEJCVFVvaGdRWU9IUEFELVFWSnZUajUyZU95cGYxMFZvamZDYTJTRC1JTnRQaHFYQWZya0Mwd2lYazNuc1EzcmVGSHc?oc=5",
+   "title": "[视频]韩国召见日方外交人员 抗议日本新版安保文件不当主张",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-19T11:31:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "[영상] 한국, 일본의 새 안보문서의 부적절한 주장에 항의하기 위해 일본 외교관 소환",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "feb4167e25e5f0c5",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (중국 2)"
+  },
+  {
+   "id": "044676d06de5cba1",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Jd2t2NjNZakpIeDEwQmJZNE9MYUNuSTVQaXF2RndTQ0dKam53bUZkTWJDY01Gb2RWM2Y3RlE1UDM3VmpUVlZ5bkxPSFpsaFZNRElzbzJEZUJ1Z08wazJUcnpYNTJBNFpC?oc=5",
+   "title": "トランプ氏がこだわった貿易赤字解消 米韓間の大きな懸案に",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-19T11:22:53+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프 씨가 고집 한 무역 적자 해소 한미 간의 큰 현안에",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "c89edc186ae5bd2c",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGhoOW5DUDhvUnB4X3U0OGJUUHFZWUQ5T25jRnlvLXdTMFdZbUc5b3lXaXpleHhQRldMODFkUlNzWGNWcS1GdV96Y0h3VDUyRW9BV0p5ajVBd2h2ak02NDdkdEtjM1hCLWNKUHdBWXJ4UEgzQUlyVkloWEQ0V2JrQ0Utem5iMGlua0F5ZFI5N3draWpRMnZDRUxvZ21aVFdZMmxzaW9JQjN3NFVaTUhN?oc=5",
+   "title": "Trump Threatens to Pull Troops from Korea, Send Marines to Cuba",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T11:22:35+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프, 한국에서 군대 철수, 쿠바에 해병대 파견 위협",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "5690a0fbaa4d226f",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHZlpxOF9tWnBndlJBQzA5WExpYlZYeDJaekVubWpsZjhad09jcUNwR3FpMnBQYzE3blVSbmxBd2M1Nnc3MGdtZEdzak1IdTBYY2xOVGxxZWlnRmhPN2Jsdzl6Wk42ejJOekxhSXhCSHpUcjFueUpZ?oc=5",
+   "title": "韓国「国民の俳優」アン・ソンギさん死去、７４歳…年末に食べ物を喉に詰まらせ搬送",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-19T11:01:20+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국 '국민의 배우' 안성기씨 사망, 74세… 연말에 음식을 목에 막히게 반송",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5690a0fbaa4d226f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3f8c34c02904c921",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mYVhSWmdSR3I3aW5tWXEzQjF3TG5fREpkajlVRXdCclZjSjlYejNJaWl1ZXUyRmVOYW5ZSmplY3lWbEE2QTlnWEFKSlpmNEVDeUJJbjFYX2dfN21UNE1MSlJOV0x6SFlC?oc=5",
+   "title": "オンラインの森：永山瑛太×ソン・ソック×坂口健太郎 「プルンギル」が問う日韓400年",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-19T11:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "온라인 숲 : 나가야마 에이타 × 송석 × 사카구치 켄타로 '푸른길'이 묻는 한일 400년",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3f8c34c02904c921",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "8fd895d4aefd0230",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQjFjZWNPQVdCMjRmTlp3bzVSb0F6T1pLX0hYelN2MWZzMWVJNHQ1WGx1dDROcUhNV3VuMl9HalV0ZEJxU3VDTTZzbFdFSml2QUg2Z0lmMFpCaGU5UmlpMXFPeG45UFR2ZlRXMHRnTmhJVmc5Q0w5ZnZERkZXeUlRMzl1QURvWmFxODB6MFl2cjBka25oaWd5dXpCSTZhYktfdjBiMzlYRHBZamRFdUtKYTFWM1hxZEs2?oc=5",
+   "title": "China renews anti-dumping duties on US, South Korea, EU rubber",
+   "source": "CGTN",
+   "country": "CN",
+   "published": "2026-12-19T10:47:32+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "중국, 미국, 한국, EU 고무에 대한 반덤핑 관세 갱신",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "656f9620f74c87fa",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ES05oT0RsLU5tTExYOFRmSEllY3EtMF80Z1h2YkNmQkJVektqUUwzajZXZnRQS1J3RkhYSzNjZDNaakRUT3VJRjJCejI5VFcweUNrRno4NEpJRzBkRXBlRmh2MmVsZjRnV2xCLQ?oc=5",
+   "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶续征反倾销税--国际",
+   "source": "人民网",
+   "country": "CN",
+   "published": "2026-12-19T10:38:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "상무부: 미국, 한국, 유럽연합에서 수입된 에틸렌 프로필렌 디엔 고무에 대한 반덤핑 관세 갱신 - 국제",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "85c1f5f353cc585f",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0JfWi12eHNYX0ZHVWtJTS1pSGpVMnBnZ2Y4WktLcEluekh6Q3FOejNidURxaFV6aUlDa1Yya0tkaDFHRGdiWkFzWkt2NGNZOFFmdVAxSlRHem43LTcxdktqUzVmOC1vdngzWXVQRldhSURJX0F4T3NKdXJiaDNMQzd3?oc=5",
+   "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶续征反倾销税",
+   "source": "新华网",
+   "country": "CN",
+   "published": "2026-12-19T10:34:41+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "상무부: 미국, 한국, 유럽연합에서 수입된 에틸렌 프로필렌 디엔 고무에 대한 반덤핑 관세 갱신",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "a887e933cf26edc1",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWQUt5NVFESE5JUXVjd3RQNjlkRUd6d2RQblZ4QWYtbVBNblRqLXRoUGE4WmtBZ1BIZmlXWFAzQXpCQWF0UkhMR1RJS1g2d0R4dC0wT0xPU05mcHZvSHRKcERzSXVGNVF5?oc=5",
+   "title": "激動期の安保：日本検討の原潜保有 先行する韓国の「壁」、豪州の「不透明さ」",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-19T10:17:09+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "격동기 안보 : 일본 검토의 원잠 보유 선행하는 한국의 '벽', 호주의 '불투명함'",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a887e933cf26edc1",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "c07d64eba2878987",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb0RkYmZaTWMxd0NkQ181TFY4Yl93Y0VWOTBQQ0NZVXBpYWpMR2xJTFE1S3VMdHFMQjhHNjBob1l5LVBlb1Jqa2xRcWNMdlFlVjY0dFZ1REtQMzZJWVpXdTMwUVNyYXVFMV9TX0hvd0RETkRwUW9COVFkTUNpZU1raU9qYjUySjkzVk12UW5KLVVMUGdiY0JMMkNEbHJiSGJ2MHJjZ1JyMDFjSkZ4aTY0LXZlZGItVHpDa2x4b3VjU0U5Zk5VUzBqetIByAFBVV95cUxOdHZEazQ4MGVtSDhJd09lZjgyMzljZF9EZEVxNWNqeFZ3QWRUYWg0UFZQU3RPTndSdDJpSkMzRldyWktSZ3lvRTZhRE51ejZ6M0JLYlRtRFl4ejFLeDBRZ2pqQ0JhQ3JXVUR5RTNtN2o1c0o1YTM4QWdVSzZ1OUUzU2tCOE8yb3dfNTNMYnBTbURob3NUMTdxZmR6NlZlSnVBZnlWNjhGaDZUQXdnemhTTTNjUy1KelN5SjlfWFFwQ1ZJNV9jaTF5Zw?oc=5",
+   "title": "China to extend anti-dumping duties on synthetic rubber from US, EU, South Korea",
+   "source": "South China Morning Post",
+   "country": "CN",
+   "published": "2026-12-19T09:30:53+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "중국, 미국, EU, 한국의 합성고무에 대한 반덤핑 관세 연장",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "338619966b1591f8",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNak9IUHpQc3JBdWRDdGlPS1ZsOTl0SHhHQkl5b0U4MHgzajBBYnlFU2ZlWktUVmJRQ295enk5d0hiOWt1dGwySG0zMGljd2w3TXFBZUZ3Z0pjcnZKMllJcktqc3JTaFNWUXZhYmJONnVud0lhczczeXNHazFPOEFfU1pxOWZkT2NKQ2xn?oc=5",
+   "title": "South Korea vs UAE Box Score - January 05, 2028 - The Athletic",
+   "source": "The New York Times",
+   "country": "US",
+   "published": "2026-12-19T09:18:16+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국 대 UAE 박스 스코어 - 2028년 1월 5일 - The Athletic",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ff29484b233496c2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 2)"
+  },
+  {
+   "id": "f190aac5aba9711a",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11TmVlNXh2d041U2c4S0tMV2FmNE9DQkwxZk1qZmhwUWRrN0hLdGpwVDdDbUdTYWJTTEZZWVVSZ1dCYWJmT2RHMFEwRlVwLVZoamtiUGtXcXotU2ZvTGJicFh3?oc=5",
+   "title": "China to continue anti-dumping duties on EPDM from US, South Korea, EU for five more years",
+   "source": "Global Times",
+   "country": "CN",
+   "published": "2026-12-19T09:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "중국, 미국, 한국, 유럽연합(EU)의 EPDM에 대한 반덤핑 관세를 5년 더 유지",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "30af1ae2b2154dfc",
+   "url": "https://e.vnexpress.net/news/news/education/south-korea-may-bar-foreign-students-with-weak-korean-from-part-time-jobs-5157638.html",
+   "title": "South Korea may bar foreign students with weak Korean from part-time jobs",
+   "source": "VnExpress International",
+   "country": "VN",
+   "published": "2026-12-19T09:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국, 한국어가 약한 외국인 학생의 아르바이트 금지",
+   "summary": [
+    "한국은 영어를 가르치는 학위를 가진 학생을 포함해 한국어가 제한된 유학생에 대한 시간제 근무를 금지하고 이들 졸업생의 구직 체류 기간을 단축하는 방안을 검토하고 있습니다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "30af1ae2b2154dfc",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "1a15327f1b9341dc",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LdS0zNC1RY282QVJ3RlczNXUtQ1h1SDFmc3poS3ROa09LTG1UY1dNQzI2dVF3MU83aHR3c29lSEpaNF9lQlBPZ2N0RzBjX0hqQVhBbUZFdUtNQVI1b2ZQb1FFVlE1bEJj?oc=5",
+   "title": "トランプ氏、貿易赤字減らねば「在韓米軍撤収」 米朝会談も意欲",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-19T08:46:29+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프 씨, 무역 적자 줄이면 '주한 미군 철수' 미·조 회담도 의욕",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "0c95583bd862efb3",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sN1lHZ05fWjhNNGx6OXFhQVlFOWQ1SUw4U3JCQldhOG04aDBTNmZReHN5U2JFMXA1Y1J4ekd6aTVfcWNDRWo2UC1mbEgtd2x6dE1Gc0ZxdGxMcUcyS0Z4cVVqQm1oQ2s?oc=5",
+   "title": "貿易赤字に不満、在韓米軍の撤退示唆 トランプ氏、米朝対話なお意欲",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-19T08:45:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "무역적자에 불만, 주한미군의 철수 시사 트럼프씨, 미·조 대화 의욕",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "ff29484b233496c2",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFR6amdRUzBnWDlHa0d5a1VNbGY5d3dqUmFEekR5cUUwWXFfYm0xSk5ScFpKQ1JWdkluNHZieXNhaVRSV05QQWpJQmpieDdDZlR3UUhibElRdExPZ00xcVBvd1d2NDVsblhldlp3bFpFaFJXZXg2MUpfelRSRWcxS0FNZjdscWNvTlN3WA?oc=5",
+   "title": "Jordan vs Korea DPR Box Score - January 03, 2028 - The Athletic",
+   "source": "The New York Times",
+   "country": "US",
+   "published": "2026-12-19T08:32:55+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "요르단 대 조선민주주의인민공화국 박스 스코어 - 2028년 1월 3일 - The Athletic",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ff29484b233496c2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 2)"
+  },
+  {
+   "id": "831625e004532e9c",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Fc3RUMnBkZlZxaFdTNjlDUlJYWnJCcURnX1JjSk82X01xcmg5YXBBTnNQZDBRaHB5dlFlV1RTUURBM3RLXzlPLURDQ3BiZjhiNk5Rb0E2eTRGVzRkSEE?oc=5",
+   "title": "Dong-Ho Lee, Gmb Korea Corp: Profile and Biography",
+   "source": "Bloomberg",
+   "country": "US",
+   "published": "2026-12-19T08:17:21+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "이동호, Gmb Korea Corp: 프로필 및 약력",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "66b35859e5354043",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 2)"
+  },
+  {
+   "id": "f10944abff39844c",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnZNRXR4YzZ4SGUzRHQ1eERtbnQwcjh4Ylp3cUdHeWNNdWZhNW9xM2oxX19wS0V5cWk1VGp4NUF1MjRGVDR3bWRTQ1kxcEJqeF8yNnVGYmVVcktrQWl3dU44eWUweDlBOHVYb29lZlAwVmRrWFFjMHlOVXBhQ0lZWkhuLWlMNHF0Yy1kYnZ4UXQ0ZGJtMU9CaW04eV82YTRxTWhSQlBZMGZIMnlXUjVj?oc=5",
+   "title": "China Extends Rubber Anti-Dumping Duties on US, EU and Korea",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-19T08:08:54+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "중국, 미국, EU, 한국에 대한 고무 반덤핑 관세 연장",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "4c01c81cc159f46c",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGR0xrd3BYQ2RUZm9Pd1pTV05kMnlhS3RFeDd6RndRQUF3aUd6bEJJZlUxVS1iUTdobUF1YXRGOWtvblJjWXhtRDNzaUpDUlhJanVkUC0zMHdoNGNGSFdBX2R6anBNRjB0?oc=5",
+   "title": "「重要な隣国」の韓国、安保戦略の竹島記述に「強く抗議」",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-19T08:00:23+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "「중요한 이웃나라」의 한국, 안보전략의 다케시마 기술에 「강하게 항의」",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4c01c81cc159f46c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "671649bf8b26abf6",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12eERzVVh3aFNRXzRtWlpaeUVPcFhudms3UXRIRDEzT0JKTDUyY3B3TTNVYkhEQ0FtNjljejhTTnB1VnNzaXplTUNjVVZldjVrcVZ4T2JUTkc5X1R0?oc=5",
+   "title": "【あすから】チョ・ウジン＆チ・チャンウク、江南の連続失踪事件を追う 韓国ドラマ『江南Bサイド』放送スタート＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-19T07:40:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "【내일부터】 조우진 & 지창욱, 강남의 연속 실종 사건을 쫓는다 한국 드라마 '강남 B사이드' 방송 스타트 <캐스트·줄거리>",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "671649bf8b26abf6",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "8a9297d60b808f40",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WRWNweHZIbWQ5YktMQ21fR3pmc2V0cDFITnB3VkNvTzBNdkhYMi1saWFWSktBanNRT3JtNXpDLVRNcEJEUFQzeVBDN2Vlc0RwclBra1FmNkowR3N3Vk5zaw?oc=5",
+   "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-19T07:38:39+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "상무부: 미국, 한국, EU산 수입 EPDM 고무에 대해 반덤핑 관세가 계속 부과될 예정",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "8a9297d60b808f40",
+   "heat": 8.5,
+   "score": 5,
+   "reason": "7개 매체 · 2개국 보도 (중국 6, 미국 1)"
+  },
+  {
+   "id": "cb35a54d4ea6f445",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmgzZnpWU2RtYVEwbHZkVWFBajBEcV9BSUhjY3V5VFp2U1pVSVpWYXIyREhoN3N3dzhETGxtRy0zSUpPQWlBdXhFb3ljdlc5dHAtQjhRSVN0aWxzV2FjSXI2UV9kZHd0TXZRdzdmWUpqU2dhXzNORGRJX3dpcHR5MUFzZG9HZkZGZ3ZwZUVJbGpUX0VBR05CSWFfSVEtOWFISGtSSWxQSC1JVkg5OGtRWHQtX29ZMVA1ZkdmbA?oc=5",
+   "title": "V-League chưa phải 'đất lành' với HLV Hàn Quốc: Trợ lý cũ ông Park sẽ xuống hạng?",
+   "source": "Báo Thanh Niên",
+   "country": "VN",
+   "published": "2026-12-19T07:25:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "V리그는 한국 감독에게 '좋은 땅'이 아니다: 박 전 코치가 강등될 것인가?",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cb35a54d4ea6f445",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "4f214516a8a75e5e",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sQjdFVTdkYzAwUWotWXZmT08tVWU3OEpNSi1sekJ2UlVNQmJDM1p0c0xlaXhBc0ZDMmZySkx4RFNyZjl5eFA4Qnk5Q0FpdUlTRmFLZG1SdlQ3UUZzNHlnV1BMV2ZiaDB1ZVpfSA?oc=5",
+   "title": "トランプ氏、安保・投資で韓国を標的に 防衛負担「不満」表明し圧迫",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-19T06:26:14+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프 씨, 안보·투자로 한국을 표적으로 방위 부담 '불만' 표명 압박",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4f214516a8a75e5e",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "e85a3cb7388bbe55",
+   "url": "https://e.vnexpress.net/news/news/education/foreign-students-at-seoul-s-top-universities-protest-tuition-hikes-double-those-for-koreans-5156499.html",
+   "title": "Foreign students at Seoul's top universities protest tuition hikes double those for Koreans",
+   "source": "VnExpress International",
+   "country": "VN",
+   "published": "2026-12-19T06:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "서울 명문대 외국인 유학생들, 한국인 등록금 2배 인상에 항의",
+   "summary": [
+    "서울에 있는 이화여자대학교의 유학생들은 한국 학생들보다 2배 이상 가파른 등록금 인상에 반대하여 12월 21일에 두 번째 시위를 계획하고 있으며, 인근 연세대의 동료들도 뒤따를 예정입니다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "e85a3cb7388bbe55",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ddb4dbfc8a209b7b",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjBpQXpoSDBQWVJNUlJjRW51aHcxMEluRzAzb3R2N1NSRUk3ZHlzb2xuMG1uT1I5b2puaGFKeTFSRTg2NXU2U3RQWTlPa0hfM0xYMUdLUTg0OFZBUWw5ZXlfc29PMkNnc1ZjOW9GUEV3bGZFbHNZaVA1R2plRUJMWDh6SC1fTmYxUm5VejNCNVhvekFpZzN0R29senFlazltMk1uNg?oc=5",
+   "title": "Người đẹp Hàn Quốc chạm ngưỡng tiền tiểu đường vì giảm cân sai cách",
+   "source": "VnExpress",
+   "country": "VN",
+   "published": "2026-12-19T05:55:03+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "잘못된 체중 감량으로 인해 한국 미인이 당뇨병 전단계에 이르렀습니다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ddb4dbfc8a209b7b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "c8119ce9bdc68e3f",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LRTFaMVNHajdUZDR6cGpnSFE4Q1RwbHBHaHR5NEJQQ09yc2x6eXhLbDA2MS0zbHB3RUpLdVU2aGlsRmwtVU5nOE15bFhPZ1ZwM2xmT1JyS3RmclBOV1VhMg?oc=5",
+   "title": "监控曝光、引发公愤！韩国女子虐死4个月大儿子：虐打19次，将其弃于浴缸内，孩子多处骨折出血；女子获刑35年，丈夫获刑4年6个月",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-19T05:45:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "감시 노출로 인해 대중의 분노가 발생했습니다! 한국의 한 여성이 4개월 된 아들을 19번이나 때린 뒤 욕조에 버려두는 등 고문을 가해 숨졌다. 아이는 여러 골절과 출혈을 겪었습니다. 여성은 징역 35년, 남편은 징역 4년 6개월을 선고받았다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1d369986230c96d8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (중국 2)"
+  },
+  {
+   "id": "a170b961bfcaba9e",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWVXdUs2dXU1cER4dGxaUkkzbVYycXA1cHlrVy16NkVSbDRZM1hjcGxaUS1vMzVtR2pDRDR6TGJPYnVlb2JybGJTZ2JUUGRzZWU0T3hBZ0FNN1ZOSzFzcnBLWEw3QW1Hb2N1LXlmNVg2c0tqT05IZHlCTFdTbFVJQmpkRlp4NFFwdGlBOS1WcVpCVlZxWG5EN0dVb3JndnFtRnp4cjJheEVscHoxYVpLZ3ZsaWxLMks3Rmc?oc=5",
+   "title": "Báo Hàn Quốc phân tích 'tỉ mỉ' lý do VFF và HLV Kim Sang-sik tái ký hợp đồng",
+   "source": "Báo Thanh Niên",
+   "country": "VN",
+   "published": "2026-12-19T05:38:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국 신문이 VFF와 김상식 감독이 재계약한 이유를 '꼼꼼' 분석했다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a170b961bfcaba9e",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (베트남 2)"
+  },
+  {
+   "id": "cc983493b6f3f962",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+   "title": "Trump ties future of US troops in South Korea to trade deficit",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-19T05:18:42+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프, 주한미군 미래 무역적자와 연관",
+   "summary": [
+    "도널드 트럼프 미국 대통령은 금요일 한국의 무역 불균형과 주한미군 주둔 비용에 대해 이재명 한국 대통령을 압박했고, 한국은 두 정상이 계속 협의하기로 합의했다고 밝혔습니다. M에서 회의를 앞두고 주요 동맹국에 대한 압력이 높아지고 있습니다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "b301a24b3d5f6ee1",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPREFLMjRCcENLWmZzZWlXYkVHUmRtOEVSa1RwY3ZJLUxyTUFremNRdVFsdWNNX2p1aEFJX0lmWUFnSWN4VVNkbDVVMHpKeXlPMDJEWWtDYnItYWQ1ZVlOdWFqNm1SQW1zLUFRMUdyQ25CbUI5YkV0ak5FbFh3YzdPTzZPa1dxVnNoVzRHQkhkMkRfSXNiZndCSkFPWUN5RmctR2txdHFYSXN4REwtQlo40gGvAUFVX3lxTE9adkdrZHlyd1ZxVTJ0WER1X0Z4MExyQmkxSlB5cWl6aVcyMTJjT09xcnpuZnJrQXQ2YWtqOThXVjhlTnpGa2R3YjBmU2pOMGFRWWFYN3Y5cWRwYjRsVUZCbWYySVRGMzlLNDNuMVNDTXdCSnJVTTJqMzdnOEZ1UGIyM0FQbDE2RUd6TVkzZkRpNXpBdF83V0RDSHZidGM3d3lYM2NfdjBfRXlFSjhvOHM?oc=5",
+   "title": "‘We get nothing’: Trump presses South Korea on trade and US troop costs",
+   "source": "South China Morning Post",
+   "country": "CN",
+   "published": "2026-12-19T05:18:42+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "'우리는 아무것도 얻지 못한다': 트럼프, 한국에 무역과 주한미군 비용 압박",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "6b599e44fdcec8fb",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+   "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
+   "source": "Japan Times",
+   "country": "JP",
+   "published": "2026-12-19T04:55:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프 \"내년에 김정은과 만날 것\"",
+   "summary": [
+    "미국 대통령은 김정은과의 회담이 어디서 열릴지 “모른다”고 말했다."
+   ],
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "0e6030bd6c77970a",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSGhFbkUzeUREbmQzYkk1MkJ0QTgwWnhEVW9PNGoxR3h6QmdhallGWV9IT1RON2FFN05yR2NacWJDQVNKZG8tMkxsMDFWdURJS3ZLNTRvSXI3UWoyY0RqSDMzWU1reWowQzZ3SG02VlZFdTUxcVE?oc=5",
+   "title": "[新闻30分]韩国外交部发表声明 强烈抗议日本新版安保文件有关独岛主张",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-19T04:46:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "[뉴스30분] 외교부, 독도 영유권 주장과 관련한 일본의 새 안보문건에 강력히 항의하는 성명 발표",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d64eb0e014c6fdee",
+   "heat": 4.0,
+   "score": 3,
+   "reason": "4개 매체 · 1개국 보도 (중국 5)"
+  },
+  {
+   "id": "a7b943652a4de14c",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03bE9BdF9CNU9SX2ZuSGp2VHl4VF94LVlMMUVyWXFnTVFkeUNMbkFEdUkta2ZVWW9uMHRoQ0RESXk2SERKUEVEQnpTbWJlZVdRbUR1TWE3eTdZWkpfSXRHcHREckhiSlF3NHhCbG5NV2FlZG9sbnc?oc=5",
+   "title": "[新闻30分]朝鲜劳动党机关报刊文指出 日本完善先发制人攻击态势危及地区安全",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-19T04:44:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "[뉴스30분] 조선노동당 신문 기사에서 일본의 선제공격태세 개선이 지역안보를 위협한다고 지적했다",
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "a7b943652a4de14c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "855ec4eb34a0f3ce",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HMURJZ2lvWW5PaG9nSDN1OVVwY1dxNVdTaTdoRGMtX0NDT1d3WC1BVS1vYk1QTEhDTUljamhIdVNyTTd5NXBYMXNic1VkX3RmUDlyRmJyaEFtSkFaRkZndkdIOFc2RFg4Zzhka2dNU3dHaTh3OXc?oc=5",
+   "title": "[正午国防军事]美总统暗示韩国应承担更多驻韩美军费用",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-19T04:40:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "[정오 국방군] 미 대통령, 주한미군 주둔비용 한국이 더 부담해야 한다고 제안",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "0139d23d273366dc",
+   "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+   "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+   "source": "Japan Times",
+   "country": "JP",
+   "published": "2026-12-19T04:30:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프, 무역적자 이유로 주한미군 철수 위협",
+   "summary": [
+    "트럼프 대통령은 지난 금요일 플로리다주 팜비치 마라라고 클럽에서 이재명 한국 대통령을 만나 최후통첩을 했다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "f6c1177f99a18d95",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WOXdHanlOZ0M2QWI3QmZ4cDJIS191UExBSmhKNkRaLXlRNzJDR2RmTWpYdnZSSy1INTJzeXNXejJzYk5JWUlsMGhzWEliRFh4SEVyc0tOSDlGTlkxdjU3WV9rbmFuOWc?oc=5",
+   "title": "韓国、国家情報院長に康錦実氏を任命 米韓情報協力の立て直し図る",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-19T04:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한국, 국가정보원장에게 강금실 씨를 임명",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "f6c1177f99a18d95",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "1e2f14d8a614e3ca",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9La2ZnR3pkeEZVRFBrMTJjV24yNDAxLUtTVHBWM3hST3VaRDRWRkdfczRVOTBjazJKODJGekRVVU53QkFWYU5mR2NHRFVrTHhvem5wSWdxNDVTaF9JdlhEY0RONWxyb1J0R0VHSjJYUQ?oc=5",
+   "title": "Justin Choi, JMC/South Korea: Profile and Biography",
+   "source": "Bloomberg",
+   "country": "US",
+   "published": "2026-12-19T03:29:38+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "저스틴 최(Justin Choi), JMC/한국: 프로필 및 약력",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1e2f14d8a614e3ca",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "cd799080d93b5c78",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GRmNiWHdaSmVOa1cxZjFRbmh0QWJETTgwOGc3VlFQRFlqemhJZ2lyd0g5UWhJQVp1a3hYSjlWTnBKVy1mUEZWcU40a2lyVl9jT3Z5NEsxbzRfUDJ4LWc5dk9HeEg1VzRuWGJoNW56SDlSZlNwU1E?oc=5",
+   "title": "[新闻直播间]韩国外交部发表声明 强烈抗议日本新版安保文件有关独岛主张",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-19T03:26:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "[생방송뉴스룸] 외교부, 독도 영유권 주장과 관련한 일본의 새 안보문건에 강력히 항의하는 성명 발표",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d64eb0e014c6fdee",
+   "heat": 4.0,
+   "score": 3,
+   "reason": "4개 매체 · 1개국 보도 (중국 5)"
+  },
+  {
+   "id": "de959afdfa85f5dc",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vLXlQREZzUUg0bHhfck1tazE3U1dORk5sbEpuYlI1cVh1SHZnd2dRN2daVjhmWWphUkE2OU5SN0VuOVczLUtlc2JvRnNUMjV2OGtQZDZtUGhfdFFGTndUVG5STUswVUU?oc=5",
+   "title": "米韓首脳会談で逆に深まった溝 在韓米軍撤収に言及、原潜協議も空転",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-19T03:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "미한 정상회담에서 반대로 깊어진 그루브 주한미군 철수를 언급, 원잠협의도 공전",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "de959afdfa85f5dc",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "a4033f30575fad2f",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTRUQkpyYUlBbi1QM25TQ3hmaEJQVzlsX3NxOTRCZjA2TEhOWDQ0Q3dFb18yaWwxd2xxeGMtdnR1QmpreGdFTWNNOHJhVEdadEthSkhDWDBiSzhzZnJSN1NmZ2tGZWtpeE1oUVpRLVpzdGpqMlBDOGwzSzZxWFljdjRlX2F5X3VYMUZrUQ?oc=5",
+   "title": "7 injured in fire at S. Korean lodging facility",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-19T02:56:30+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "남측 숙박시설 화재로 7명 부상",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "37f39d7610a9241d",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (일본 2, 중국 1)"
+  },
+  {
+   "id": "1d369986230c96d8",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50TzBKVGFCdXd2RTlPOXlpT2NXYmtFaWhOSTBiazhUZzc0SkM4UWRHWWpHQUdnRzBvaTlmUjRteUg5ZFRGRnlQakJGU3hCcG10bDlxUkxsd2ozNlZnVnNGRw?oc=5",
+   "title": "女子虐死4个月大儿子：虐待孩子19次，暴力殴打、弃于开着水龙头的浴缸内，孩子多处骨折出血；韩国法院：女子获刑35年，丈夫获刑4年6个月",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-19T02:35:20+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "한 여성이 생후 4개월 된 아들을 19차례 학대하고 구타한 뒤 수도꼭지가 흐르는 욕조에 버려두는 고문을 가해 숨지게 했다. 아이는 여러 골절과 출혈을 겪었습니다. 한국 법원: 여성은 징역 35년, 남편은 징역 4년 6개월을 선고받았다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1d369986230c96d8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (중국 2)"
+  },
+  {
+   "id": "66b35859e5354043",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSMVNKQ1l6ZUxjeDd5cHBUbW05cGxtcmF5VzhWZVR6T09TT1hGQkU2SXNWVUlLbXVBSjBReWN4LW54RkNwN3VjNHh5a0hEN1J5VUtoc2RtdC1YclNzR0E?oc=5",
+   "title": "Myeong Hyeon Kim, Gmb Korea Corp: Profile and Biography",
+   "source": "Bloomberg",
+   "country": "US",
+   "published": "2026-12-19T02:16:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "김명현, Gmb Korea Corp: 프로필 및 약력",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "66b35859e5354043",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (미국 2)"
+  },
+  {
+   "id": "4521ffe57d25069a",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TWC1ZdjI4RFNKTXdkVDB1ZkNWcnd6MVNrQjJsdzd2TzFsYXpQZlU2OXcxZ0JWZ05HeWg1OXBxVGI1amFIRWpqYmVoYmZ0TG51aXFCZXNuMTBYNzdXTmpsS3FOdGlCUUlxaW9lZFdPdTdVd2V6OWN2Wkg2Z3U?oc=5",
+   "title": "In pics: outdoor ice rink in front of Seoul city hall in South Korea",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-19T02:08:13+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "사진=서울 시청 앞 야외 아이스링크",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4521ffe57d25069a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "62bdd6aa25e131ca",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yaVNrS2xsMXdsdWwtOS1sd2VBUnZ0RjhGV0NiaDdCZDFsVHdjbDEyblFqbEhmVXVMM3ZtRlRzVFVsMTBBd0JLcV9sRk5FSkp1OUVERG12SzI0aWdqZUtZbHVB?oc=5",
+   "title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-19T02:00:00+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프 씨, 한국 대통령에 주류 경비의 부담 증박하는 “합의 도달하지 않으면 미군은 철퇴해야 된다”",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "fdf4a9fd00f3f7a6",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSVJaWVBsMjc0ZVhHSDBVRFdXLUpmdnJQeWhGb3BzMmNKcFgtSHlsOGdFa2NEU1Q4ZWNaeHhTNGo0TG9LNDFWNGEtT29LZ2dxd25jSkhjT1k4RFdKeFlUVTV5dW55VGhMS2JSVFpMcGwxNHlzN3dXM2xpc0cxQWZTZ3NaWHRmTmpvdUF3TEU0UjdxQXNVRzllalB4NHExbmdJUnl3VjNCRmtXQXluYjhDeFlnUG1nZDZ2UnpJSXlXOHJtNUE?oc=5",
+   "title": "Tổng thống Mỹ dọa rút quân khỏi Hàn Quốc, dự kiến gặp lãnh đạo Triều Tiên",
+   "source": "Báo Dân trí",
+   "country": "VN",
+   "published": "2026-12-19T01:06:58+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "미국 대통령, 한국에서 군대 철수 위협, 북한 지도자 만날 계획",
+   "mode": "free",
+   "korea": [
+    "south",
+    "north"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
   {
    "id": "601accd85de89152",
    "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
@@ -18,9 +1195,27 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "e7e9722214f05e3d",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15YVR3WTd5dUFTT1RLRUZQaTdwZzFrZHN6RE93VW4zdHVHRlZWZG1ocThjZm0wNkNJZFZnSmFuUVNNak5WWERWUlJkbFRSUVo2VzFuTkk2Z2R1VlpsTXIwdV9uRXV6ZHF4Um52dmxR?oc=5",
+   "title": "The DPRK has officially ratified the friendship treaty with Belarus that it signed in Pyongyang in March, according to reports.",
+   "source": "CGTN",
+   "country": "CN",
+   "published": "2026-12-19T00:30:37+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "보도에 따르면 북한은 지난 3월 평양에서 체결한 벨라루스와의 우호조약을 공식적으로 비준했다고 한다.",
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "e7e9722214f05e3d",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "0862792e4a41f68c",
@@ -54,9 +1249,9 @@
     "south"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "29985192c5357aa9",
@@ -75,9 +1270,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "f84cae94957a02e6",
@@ -96,9 +1291,30 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
+  },
+  {
+   "id": "a4f71c120d073e61",
+   "url": "https://vnexpress.net/ong-trump-du-tinh-gap-lanh-dao-trieu-tien-vao-nam-toi-5157794.html",
+   "title": "Ông Trump dự tính gặp lãnh đạo Triều Tiên vào năm tới",
+   "source": "VnExpress Thế giới",
+   "country": "VN",
+   "published": "2026-12-18T23:50:07+00:00",
+   "collected": "2026-12-20T00:13:26+00:00",
+   "title_ko": "트럼프, 내년에 북한 지도자와 만날 계획",
+   "summary": [
+    "트럼프 대통령은 내년에 김 위원장을 만날 계획이라며 주한미군 감축을 위협했다."
+   ],
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "dde8f6ee41ac8f20",
+   "heat": 24.5,
+   "score": 5,
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "914e9a67fb752461",
@@ -132,9 +1348,9 @@
     "south"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "d9a592e30529b7e8",
@@ -150,9 +1366,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "45e841a848870d47",
@@ -169,9 +1385,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "0830313aaba9f954",
@@ -187,9 +1403,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "5bd2d473c0d4f01b",
@@ -205,9 +1421,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "ed94f831c4252673",
@@ -224,9 +1440,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "a0504186d76e7445",
@@ -242,9 +1458,9 @@
     "south"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "fb9f63cb5d2b3432",
@@ -263,9 +1479,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "65ada3b9f90e3d2a",
@@ -281,9 +1497,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "5df29f908b6b87af",
@@ -299,9 +1515,9 @@
     "north"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "24f0e7709bd11ddb",
@@ -407,9 +1623,9 @@
     "south"
    ],
    "cluster": "d64eb0e014c6fdee",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (중국 2)"
+   "heat": 4.0,
+   "score": 3,
+   "reason": "4개 매체 · 1개국 보도 (중국 5)"
   },
   {
    "id": "3f7ecdef2903cd1f",
@@ -442,10 +1658,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "496afa68a04fb026",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "d64eb0e014c6fdee",
+   "heat": 4.0,
+   "score": 3,
+   "reason": "4개 매체 · 1개국 보도 (중국 5)"
   },
   {
    "id": "d5f29740bd1a2b81",
@@ -605,9 +1821,9 @@
     "south"
    ],
    "cluster": "d64eb0e014c6fdee",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (중국 2)"
+   "heat": 4.0,
+   "score": 3,
+   "reason": "4개 매체 · 1개국 보도 (중국 5)"
   },
   {
    "id": "1d2fa8474b355bae",
@@ -1354,10 +2570,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "1a828b217d48f643",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "37f39d7610a9241d",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (일본 2, 중국 1)"
   },
   {
    "id": "616585df80957d16",
@@ -1835,10 +3051,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "10edac68b70d12bb",
+   "cluster": "58a6733291354d0e",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (일본 2)"
+   "reason": "단독 보도"
   },
   {
    "id": "290298694a06e871",
@@ -2401,9 +3617,9 @@
     "south"
    ],
    "cluster": "37f39d7610a9241d",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (일본 2, 중국 1)"
   },
   {
    "id": "e886bf6e59263cf5",
@@ -2770,9 +3986,9 @@
     "south"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "5140aa1172f646e2",
@@ -3271,10 +4487,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "0d9708ce07a622df",
+   "cluster": "bae412296a10cf95",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 2)"
+   "reason": "단독 보도"
   },
   {
    "id": "66f78b765f2d4734",
@@ -3380,9 +4596,9 @@
     "south"
    ],
    "cluster": "dde8f6ee41ac8f20",
-   "heat": 18.5,
+   "heat": 24.5,
    "score": 5,
-   "reason": "14개 매체 · 4개국 보도 (미국 5, 베트남 5, 일본 4, 중국 2)"
+   "reason": "20개 매체 · 4개국 보도 (일본 11, 미국 8, 베트남 7, 중국 6)"
   },
   {
    "id": "20459464f8ae5a08",
@@ -4468,7 +5684,7 @@
    "cluster": "10edac68b70d12bb",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (일본 2)"
+   "reason": "단독 보도"
   },
   {
    "id": "8727a850e2383e12",
@@ -4944,10 +6160,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "863b801a5c03130a",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (일본 3)"
+   "cluster": "9f9d497413385a4a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "92de3e79367f4c6e",
@@ -5490,7 +6706,7 @@
    "cluster": "0d9708ce07a622df",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 2)",
+   "reason": "단독 보도",
    "title_ko": "AI 붐 속에 한국 ICT 수출 11월 사상 최대 기록",
    "mode": "free"
   },

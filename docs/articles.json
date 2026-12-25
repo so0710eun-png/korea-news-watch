@@ -1,6 +1,1191 @@
 {
- "updated": "2026-12-24T02:00:26+00:00",
+ "updated": "2026-12-25T01:57:51+00:00",
  "articles": [
+  {
+   "id": "898c9e9e0b1f7b24",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QU3llaEppN3dCb194cV9Qd3lLTlhLaEtya2dLNHlaYWlYX3BWeHJCLTF5c0ZnZXM1ZUJaSV9kSnIyY3dsd0tVRzhmM2hOb1k0M0lTbzZqLXNwMFlHeWVSZHQ1NFoyN3lJUzZldUJ6dld2bXdsWHJkUGZXbE5VQQ?oc=5",
+   "title": "Korean translator fosters Chinese cultural bonds",
+   "source": "China Daily",
+   "country": "CN",
+   "published": "2026-12-25T01:03:57+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "898c9e9e0b1f7b24",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "78f817f8107dd80c",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOanJ3WVFYZ2JyTTdBWnM2LWpVWFZvTmIyUjkzbVc1RTk4NGt1MnFmZnlhNlU0ckloc3ZPSGNKeWtqZFBQMjBmUEhtT3RaN3VSejZnSzIzN1JCQ0lLNXBNSGFhZG50VkplWFVJcXlaUXpXM0I4WHQ5YmtXX2tQM2N4cFVHQ1l0bUhmRjlmTExKangwU2I0bGdyS25nLUV6YXJramZoamdocUIwZ1V2cFZ1X1Z5ZEwzd3k3d0MxOUV1aVFPV1NjNC1MR3ZPVFJtOWdIZU1QMw?oc=5",
+   "title": "Inspired by Koreans, Christian group brings ‘Jesus Birthday Market’ to Hong Kong",
+   "source": "South China Morning Post",
+   "country": "CN",
+   "published": "2026-12-25T01:00:12+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "78f817f8107dd80c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "6e0e1261ab7957d8",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1hGREVfa3dVTnhxZjBVYS1vbHEwTnA5OUVBWm1Ddy1jUHpoenU1c3V5UlZ0eDY1UXlYTmk4OXdReDBBTU9US19xcC05alFyQVlseUcwckdodXY0a01hOW1seHd4NUdLQUhLWlExNWJvSU95d2VUVFVueU0tZWJBbTFHQjdhdEN0bENoWHpORFJkWW5PODFTalMxS0tBd0U?oc=5",
+   "title": "The North Koreans risking all on the perilous journey to reach South Korea",
+   "source": "AP News",
+   "country": "US",
+   "published": "2026-12-25T01:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south",
+    "north"
+   ],
+   "cluster": "6e0e1261ab7957d8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "97c4b7ea55f983c7",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAydHpBWWRKX3BQQXA4TW9zSjhuODRIRm5iT3RwN3RVd3FISEtUak1sRkkyVF9DdTV0bTI4U2hBRjFqbnJQZ2w0TWFhclhkZWlZeTI5UENONk90c05vVEhPUWZPNzdVb3I5?oc=5",
+   "title": "韓国：李政権、若年層離れ加速 最高裁長官、弾劾訴追が波紋",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-25T00:29:50+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "97c4b7ea55f983c7",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "fa29a055d413b192",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HSnF2aXdubnRqdUJlTU1ZeEVydFNIM3kzZ19IMHlTeHlEdVJyV2t3eVlhNUdIRWcwN0ZqLW1BOVd6VjdDTmViVTRoZTBkN1UyMjBTZXdld3pReEhuQTczNFJIQTlEbWhz?oc=5",
+   "title": "WBC台湾代表フェアチャイルドが韓国球界入りのワケは？「実力を証明できれば…」あと“6日”に注目（スポニチ）",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-25T00:10:26+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "fa29a055d413b192",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3bda1066ae6c7fc8",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
+   "title": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-25T00:00:08+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3bda1066ae6c7fc8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "89c5f592ba45d5d1",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb29zVW5nRXQ5X2x5eXU5U1lvT0sxSWg5U3hqQ3dUSUdhTkxvWGlsdmNTRnFyZzZyc0pHNjEtT2tzQ1Rkc1RCS0JZWnFLVUctSDBqN19ORnRPcFBRME84SDQ0eHhQdGpDNFp4cjI0b01oOXUyMmItZ3VGbHNKOFMyVlVBcWVWei03a09xZnhXRHdOaGV4WXNTcHQzVmNrQ0swZ2ZJUjlaMVZJb3FRazl2R1dvdWE?oc=5",
+   "title": "Goldman Sachs to Buy Korea’s Top Navigation App for $449 Million",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-24T23:54:15+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "89c5f592ba45d5d1",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "7966ad229ac8b799",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
+   "title": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-24T23:30:03+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "north"
+   ],
+   "cluster": "4126780f084f724b",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (일본 1, 미국 1)"
+  },
+  {
+   "id": "219931c6cc0c96a9",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Xb09xeHVhTTdQYnpyR20yNzkyYW1BOV96Q09YSUl3Nk9UOUR4WVA1SkdSUHEydDhFdXBVejBUOWFDeXg1T2lsNHlOcm9IdTA4b2hLcjNnQmp6OXJiMFNXbnRJM2dpZE9pVU9FbQ?oc=5",
+   "title": "「円より弱い」台湾ドル、利上げも力不足 海外マネー流出で韓国と差",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T22:30:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "219931c6cc0c96a9",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "fae6f2fe89e44d71",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFaURQanlTLWp0YXZWWi1uVE95WllVU3ppX3l6bUJudXFDX2NKQXI1TnRpYWlHM0k1dnBPcGJ6NHBxVWw0dk9DUTRJTkZwd25Hc0NneE9tVEE3VldNbk1IclNqc0Z0RVdu?oc=5",
+   "title": "日本、韓国経由でMLBの年俸調停制度を回避 グリフィンに見る海外移籍の知られざるメリット（スポニチ）",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T22:07:56+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "fae6f2fe89e44d71",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "b38f3f10cc2f6362",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xRkNnR1U5WEZsZ3JsNW9OOEZfVWo4SEtXRFc0U0R5YXFlRUFXLUx2TDBSemlHNjZ0R19Tem5VTDhZQkFRVXNsbTI3Z2tKQzExbU1ISmZBNzFBcGdv?oc=5",
+   "title": "最高裁長官の弾劾、学生の抗議広がる 韓国、集会に８千人超",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T20:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "b38f3f10cc2f6362",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3fd436a055ea470c",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mVUpSOHFfUEdNWldOTk1PdjFhRHFoZXh6c0FwNWFMek54cS1FcWh5UGhXUHZNZlZSVl94RC1iMTNSNDhzTU1JN183eEowbGdrMk5FYWtiUktvb2ZfcC1mV3UtbUhRbUNkWTBhNw?oc=5",
+   "title": "韓国の産業用途AIの道筋は...「財閥のデータ結集」「他国とも協力」",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T20:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3fd436a055ea470c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ecc2ff6198952661",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JWmhFeUMycFhjRUUxQkgyYmhJZTNFc3lOSzVBUEVKcU50YnMtQW9xQnFIYjMwcVI3eUNwdUVWLTFnVE5GOFNWYjBpSWJMSk4wSno5NnBYamlZalph?oc=5",
+   "title": "「世紀の離婚訴訟」財産分与１１４０億円 ９年半かけ決着 韓国",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T20:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ecc2ff6198952661",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "f3c2e3edc2759eb2",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DWUdIbkNKVzl4N29wUWRpT255c2phUUpMLVJwVzBpQjcyaDVha1NTazBTTlYwc1plaUlYTzdLUjRsU0twSEJubWJnM2xfNW40N2cwZzA4VEk0SUFvTDZKWllIeXJoazd1X3p6cQ?oc=5",
+   "title": "体制崩壊論を覆した3代78年に及ぶ北朝鮮の「戦中」 金正恩政治は15年",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T20:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "north"
+   ],
+   "cluster": "f3c2e3edc2759eb2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "4342aa382ecfdaaf",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aZzlodTVmNXNQNjBDOF83a2NWa1RLcVgtS183SUhvMGNwWWM1SE56ZWtXT1FsUGdfNTlqVjkyeE5DUllRRHN2X2llb1hXT0JYMGU5a3RmR2pJY2lmdG9UbllsT29GUVlV?oc=5",
+   "title": "韓国：旧統一教会総裁、2審も実刑判決 ソウル高裁",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T17:01:24+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4342aa382ecfdaaf",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "5f146f69ce571e0e",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTi13MVQwakFxRDFVNHRCbzNpRFNEVGdWMmh1eFJpdFgwNHc0d05ZbHZhMFhwd2R3SjhGTWg5YWN0R3JZandPc21qYWszZUR2NWd4OGVRUDJyaXJFWlV6dXRXeHFhQm1hNU0wdlNxRElCT00wTHdmdXg1WW9XT2loVUhSeHZjNUNZamdRX0FBalFYczFiZVVYN0tTNUJIQUU?oc=5",
+   "title": "インバウンド消費“中国半減”続くも全体好調 伸びる「韓国」 （2ページ目）",
+   "source": "日経クロストレンド",
+   "country": "JP",
+   "published": "2026-12-24T15:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5f146f69ce571e0e",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "a82b929045785e50",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JZzJ6TXJvaXFOTFVuNGNhaUdsTzg2STRFS0lQbWUtNkpYeEp5eEdMNklHS2FyekNyd3p4MWc1cmZUNW1VelJBdWdfaDJiT2tUREtFR0puZmNtUDJkc3RuSmlleUlhaGJpNUd1VTBwU3JrTEdH?oc=5",
+   "title": "Young-Seok Jeon, Nvh Korea Inc: Profile and Biography",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-24T14:43:55+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a82b929045785e50",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "1655a392fe4d071b",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03aFF0TmhmMEdvZHZfdjdsWjNzYkswdVR3a29HTUI5QTh3MURKdHBaZS1IX09vWl9JMy05LUpoWHlZTHVhTFpxZWJoZkowU0NUVExWR3RCMk9HZnMxQlpTTjN3?oc=5",
+   "title": "AUKUS submarine push risks undercutting Seoul's strategic autonomy",
+   "source": "Global Times",
+   "country": "CN",
+   "published": "2026-12-24T14:37:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1655a392fe4d071b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "85f052729f1de416",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaUnRFb0RrZE1sbVc0SDRPWlJjTXVYQXRab0ptWVlNWjhBNGk2QzBBWHgxUktWQVdraFQyS1FqbWNWZXlZbWY0dlFOWnIxaURmNFlJVmM0RG0taEJVaHdGRnRuUlBsR01GZnUyaGRNaVZ5T2wxSWc?oc=5",
+   "title": "[中国新闻]调查显示超七成韩国赴华游客对中国旅游表示满意",
+   "source": "CCTV节目官网",
+   "country": "CN",
+   "published": "2026-12-24T13:29:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "85f052729f1de416",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9b0aa23f58d186ce",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82RnhWOTZWUzlKSEZvV1FHT2Y2a056bTRGSWJKajBsc1NUNHppTld5Vi1sdXV0QXZ4WUFlM1V6WmJnQzc3NjVzTVhjTHY5OVQ3a3BrVUppUC1LSGxtVURIeDFOemJqb3VlN1lCYlhINW5YQXllUVcwSw?oc=5",
+   "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+   "source": "央视网",
+   "country": "CN",
+   "published": "2026-12-24T13:25:20+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "north"
+   ],
+   "cluster": "9b0aa23f58d186ce",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "b07705c0878a65fa",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVowUlFGVlNLTjgzZmlYTUpjNmkyXzNScVYtT3dKT3Y1elBVUnRzdTFpRWhjS05yRVlTOU1uSlc4MExCSzFCNUpZaFhnZl9ZLVdQQjI1ZkZWcHpXWjNvTlBGT3J2X1BlbmRtRktaY183M0pxNVpvTzNnam1lVS0yT3VzSUwzYW8?oc=5",
+   "title": "未明の学生総会、夜中の国会前集会も 若者離れで韓国与党が窮地 [写真特集1/6]",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T13:05:23+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "b07705c0878a65fa",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3571d02e94de80f1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wdFRWUW8zZzk4R1lqMElzSldKbnY4M0hWWC1OZnlQRC13MDhsYnFTcXhILWFyLV9FeVkwWjlvUUNzMmJtMndtVHlUZXlYQWhLX2hMRW40ZjRQRHNlT291RW5n?oc=5",
+   "title": "Over 70% of South Korean visitors to China satisfied with their trip: survey",
+   "source": "Global Times",
+   "country": "CN",
+   "published": "2026-12-24T12:48:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3571d02e94de80f1",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "4b9436561115ca44",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2hDZ0JrdkhmRml0SDFDbC1sSFlXSG9wSzJNOURmV3BPZll4Z0N5X1lqR1ZMZmpfNnZLczFCdlJscWhCXzZPQnJCV21IcHdxVkJGYklLdTVOaGRhQU14SGdYOHhIQTdBYVhYUnRPYlhzTE5taHVUempzWmhPckRCSVhrMFRaaXFGdjRJWW1pYVYyTDJuZUw0clZIbUZqY0ZjVjQ2X2ZLQ2Z1NTlEeHdfTVp3azZlNndT?oc=5",
+   "title": "Opinion | South Korea’s baby steps",
+   "source": "The Washington Post",
+   "country": "US",
+   "published": "2026-12-24T12:16:05+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "15be397160393d43",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (중국 3, 미국 1)"
+  },
+  {
+   "id": "1674d388cce19daa",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUSVF5NTJNMlpHbGh5MmJ1MGNialRGdjI2NDNkZUhNTXAyclBud2tOTjVuNnFRaVJQanpvT2l4ODZvdlJCNlYwVy03TWYwb0RCUjVXOTlIMHNBczM0WGt6MzBBQkZ1LU0?oc=5",
+   "title": "旧統一教会の韓鶴子総裁に懲役２年４カ月 二審も実刑 ソウル高裁",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T12:01:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1674d388cce19daa",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "650f266f3326261f",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TZFRVNTNMeEMxdUZzMDQ1YTF0ZS1XRkR2UW5nMHNVN0FBcWNfWDNDdTMyZmhYd2tYVHd1bVhrR01aWWQ4c1Rtb3R2Z25wVnNJajRKaEJ3SDZHa0V3ZXVhWDhDa0d6OFB3SFE?oc=5",
+   "title": "旧統一教会の韓鶴子総裁に懲役2年4カ月 二審も実刑 ソウル高裁",
+   "source": "朝日・日刊スポーツ",
+   "country": "JP",
+   "published": "2026-12-24T12:01:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "650f266f3326261f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "e1b0666c2e331174",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHJzZnpFanM0anNWVTdTQjhSVnNGUm1aRkZIVThsb1Rpa29KRzR6SUpGVktHeGQzaVVWcWNBcVVITU9WUDktd1U1TUl6VHNPVzlHWHFkTTdQYmJ5ZDFiYlQ5RUY4V1hDU1d1VmQtN2o4REZnOTZMd3cwQnpoUFNNTHRHU01CbHA5ZENEVFBVX2RjTkNtREtETkJJMXp0ZFViU2NCaWhJc0lmeVc3UzVaVm96VTFDS0Nqd1k5dTVKWUtrR3hWVlZj0gHHAUFVX3lxTE9KZmtYbDdlWjcyTnhHdXQxSlNVeFI3ejhoZTZpeTVFTzdwMENra2FIUi1FanpFeEpPcTcza3p2S3dJMmxzWklqMXpEV0xyVE1PcTBHRTBUUHhZRzQ0TGJrOXQwcGhmR3NSSkdWZkt2cjB5cjJ4MkZnWXJ6clY4dlhibUg3VWExbGNUS1hNVmhOaDc2dGs4ekdLRmdJb0lmVzRubWFkVHk4WmhUMExHTlpwejJZakM4VFJuS3dHR0g1ZTZuX05zaEk?oc=5",
+   "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
+   "source": "South China Morning Post",
+   "country": "CN",
+   "published": "2026-12-24T12:00:08+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "e1b0666c2e331174",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "68eaebe5ac126cca",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tMkZmNjR1LXRkUEZ6NjFaMlQwSUxoX2pIZW1LdzRJakNHdnlCdDREMXdIc3pZdDVsSVdGZGhlN3JENTZOMTZ5TXZQeUVjZ3BjNWY3QXpGZkZGdXU1al9FRnJqSm96dWVU?oc=5",
+   "title": "オリコンニュース：永野芽郁、『ヒマチの嬢王』でアジアプレミア 韓国と台湾を訪れてファンに神対応",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T10:53:08+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "68eaebe5ac126cca",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "6280ac9fec4753b6",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZMU9WdjZFVzJfMXlZV1V6a3pFYWhoOUt1SVIzWWZZWi1EeG14NGJJTTFzTFQ1aXRMWjB2Ymc3R3V4cDVIQlU2a29nM0ZkdFRoSFQxRjVOSXdPNmoxaHNzbjJZSFJxRXNNWEwyYg?oc=5",
+   "title": "しまむら、韓国に進出へ 27年2月以降にロッテマート内に出店",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T10:51:35+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "6280ac9fec4753b6",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "0a9f8e429063c1fa",
+   "url": "https://vnexpress.net/nhan-vien-ngan-hang-han-quoc-cao-dau-de-phan-doi-chuyen-tru-so-5159763.html",
+   "title": "Nhân viên Ngân hàng Hàn Quốc cạo đầu để phản đối chuyển trụ sở",
+   "source": "VnExpress Thế giới",
+   "country": "VN",
+   "published": "2026-12-24T10:39:24+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "d340e681bae43c28",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fUkp3bGxVMVRCa1dvWVVGLVpRT0tSYW9IdjJhYnJHblFONDBUazNtWHZqQmxNRlg2TXNJa0pqZ0o0NTBuZ3V6dk1aLS0wTnREbGdzVjNQNnFsTUxYSlRJdA?oc=5",
+   "title": "Cell Rep | 为什么长期压力易抑郁？韩国团队揭示小脑 DCN-VTA 通路可塑性介导慢性应激诱导的抑郁样行为",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-24T10:06:59+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d340e681bae43c28",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "2d85464981ac656a",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nX2pKc3lha3dsZktzUU9VRFRVMkR3bWJkUGI2UU1IT1VCVUQwdjMxX2QtZWRzOGFqZnRjQUdwcDVpeC01QmVTbUY0Q29XaVpCZU5CdGx2aHFKV2pu?oc=5",
+   "title": "韓国版「アンナチュラル」からホ・ナムジュン、ハン・ソヒ×ナム・ジュヒョク最新作まで tvN2027年ラインアップ動画公開",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T10:00:03+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "2d85464981ac656a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "92b4f3fbabeb220f",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMHhGLXp4Y0NxbDdkQTBUdnpKczFuWGVORk1oN09HVFF0ckJucVpEUTI0OHNJMEk0RkZrN1Z1LTVwMFJ4U001RG8tVnRFbkc1bGZpWWx3RUswM2F6MVJkd0JiaWNWNy1zdHMxdg?oc=5",
+   "title": "住友化学、東レの電池材料韓国子会社を買収 膜製造と塗工を一体化",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T09:52:25+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "92b4f3fbabeb220f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ce1539894a204f05",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yTDdHUFljRzlZX09xUlNoZHU0OEtQaGxmT2dWRTQzUGZKRml5Vmw2dEhLaWxvYzZvcy1RMXBDQmpQX3FHT2tFQlY3NHRvaHdQQ0lwNjliU2ZOeE1ZTVV5N0xtdklva3I5bGJyQw?oc=5",
+   "title": "ソウル高裁、旧統一教会の韓総裁に懲役2年4月の実刑 金品を提供",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T09:50:06+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ce1539894a204f05",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "1a1fd090dcec6f51",
+   "url": "https://thanhnien.vn/cuu-tong-thong-han-quoc-duoc-tha-bong-trong-vu-an-tai-tro-chinh-tri-185261224151950144.htm",
+   "title": "Cựu Tổng thống Hàn Quốc được tha bổng trong vụ án tài trợ chính trị",
+   "source": "Thanh Niên Thế giới",
+   "country": "VN",
+   "published": "2026-12-24T09:42:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "e330173f063e4514",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ndUdYbmJNb2VKaXh3OVltakhGMGZzc0tMNm9mdUhZZ09OYnJiOEVvamI0akVkUERjUG02djhNYWFvRGNBNElNdVBfNTFCQkN1cUNWR255bmQ3aFdUNEdOMjZwSVpkZHIx?oc=5",
+   "title": "水上剣星、日本と韓国の事務所に所属を発表「これまで以上に活動の幅を広げて」 『仮面ライダービルド』氷室幻徳で人気",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T09:18:48+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "e330173f063e4514",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "98ccb22311b60088",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hSjQxNGZoT0dWRE9ESl9uVVNta1JQeTdGVzFFNGU2djBSUW43WDl1V1BrSXdvbGNpNUcwZEMzVmc1NTQ5NFpRODJDOV9KeFpueGY5UlhSNWJkdUgt?oc=5",
+   "title": "水上剣星、日本と韓国の事務所に所属を発表「これまで以上に活動の幅を広げて」 『仮面ライダービルド』氷室幻徳で任期",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T09:18:48+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "98ccb22311b60088",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "7d4cb67294fb452f",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vTG04MURyYzB3TXBGVUhqRjQ2RlJPM3BCUWVzSE9waGUyNTV6a1lCcjc0dVNDVE5LSTB0c0lNaGdwWHJFTF9hSXNvYVc0YlZYRHBoLW1wTVlvMEk?oc=5",
+   "title": "韓国発トラベル・ライフスタイルブランド『RAWROW』日本初の常設店『RAWROW SHIBUYA』が明日12月25日(金)グランドオープン",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T09:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "7d4cb67294fb452f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9a4648dee69441d1",
+   "url": "https://www.japantimes.co.jp/business/2026/12/24/economy/japan-labor-productivity/",
+   "title": "Japan’s labor productivity ranked at record low, below South Korea and Poland",
+   "source": "Japan Times",
+   "country": "JP",
+   "published": "2026-12-24T08:36:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9a4648dee69441d1",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "5a6f1b671d42231e",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWVByZHVHa0RUSGlsYVBsWmJQbGU3V0xHRDdyOUxGeTNDMTRDUzZ3cTdwX3dGZnNQTllZV3AxSTBvSGs1N3dzZUxrTkdSSGlYR1pPY1U4NFhFVEItZ3MxM3Z5eGRRamNlQ3M0QUVLYU4ta2VNVzk4eFpHRkhtSHMwOEhhY3BWdG0yMzFsdU1aMXQyZnpiTkxib20xYld2TGZsdm5QRGQ1S29YYzNIVnJVOUN6dXpHVkZvRUtTR3NR?oc=5",
+   "title": "Phán quyết cuối cùng 'vụ ly hôn thế kỷ' ở Hàn Quốc: Tỉ phú trả vợ cũ 706 triệu USD",
+   "source": "Tuổi Trẻ",
+   "country": "VN",
+   "published": "2026-12-24T08:09:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "1a0198e8f9613419",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91WWNmV21zLU1PeENEQmQ0RW5CSktSMXVwSGVnemU0eU1Idmo0eGpUSzFhYVVGeW5CR0FjX25ZM19XbTVRV3R3NE1DZHBfWkotX19oNWpIeDkxYnJVRzhzMThhSUExdlpHelR1dA?oc=5",
+   "title": "韓国の尹錫悦前大統領、世論調査の無償受領は無罪確定",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T08:01:53+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1a0198e8f9613419",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "0d2e7260204589f4",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zX1ZrbFBodlhTM0I4WmhvdGhZNktqdlI0anlPeDRvcEhsRDlXOE05SUgzZTV6LWdrSlhDLTgwRnV6dGVsbHdOUmpya0dySmJqRUJjam1LekdhYVUzdGpxS3N2Z21xRllpaTNWWXFSYnYtNFBpd1BLbA?oc=5",
+   "title": "韩国“统一教”头目韩鹤子二审获刑2年4个月",
+   "source": "央视网",
+   "country": "CN",
+   "published": "2026-12-24T08:00:52+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "0d2e7260204589f4",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9fe6b7c3bf9b3005",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SNXRuNEdtMlNtRnVXd3pza3FFdlM4aUt0eXd2c0hoUGEtd1dKNHVfcUVWTWFjMkxyeHlkLWdzTnFMUU0yOWFiUEttRkxOVFNSMlA1Q0MtTE4xMlhVZzlKMQ?oc=5",
+   "title": "数联中韩·智汇城阳中韩数字科技智能产业对接交流会举办",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-24T07:43:40+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9fe6b7c3bf9b3005",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "5738c4a04d3bd13d",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CR3g0a2ZCbVJSaFMyWDFnSmt3RW5LVkkwdHNRYUV2YVZySjgxcGpneTFURGhHVkhEMVZySl9RNkpjcjBfRlBzTVRWLUtxNHYxSFI0VHc3ZC0tb0Ewb1pHSQ?oc=5",
+   "title": "韩国“世纪财产分割案”落幕，SK集团会长崔泰源离婚支付47亿元",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-24T07:39:05+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5738c4a04d3bd13d",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "694a634fe20b34e2",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdUlXeE8yNWtMVnZ1VVZFNDgxUG5BdDNtOWZrV1ZNMTZENi1iNzItbHpIV0lrMnBpd0o1Sm03NGN1bGVvYjc4dGpPcmdMQ3RwYmloS1Z3b05pcXk0WVB4bkxXanBuaUNCNktYVTBUbnFYdw?oc=5",
+   "title": "外国人技能実習から育成就労へ4月から制度変更、ブローカー排除へ政府の関与強めた韓国を参考…「財政的支出は膨大」と課題も",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-24T07:30:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "694a634fe20b34e2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "d84604ed6958a5b8",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aV2hsankzRUV3blBxR041d2ktZ0RSMlBXRmh0Z1Zsa1FXcmYzX2lYTXhlZmtUcmkxRUljazIwMWIxRDlOM1M0RmxDaUd3MXhmUF9uVWlzVVF0ZHFYMDJleWN6bDlMZWpEbGhzeXJR?oc=5",
+   "title": "调查：逾七成赴华韩国游客对中国之行表示满意",
+   "source": "人民网韩国频道",
+   "country": "CN",
+   "published": "2026-12-24T07:24:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d84604ed6958a5b8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ef5c49f96291a2af",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW5fNVE5Z094X2tIWHIzREFwdHN4ckJHeHJZSWZ0UG1wOGJjdWdjQi1uOHF1MGxERzNuT2d3OENWZm1OQjlXWFJldEJ4MjI2UlZpRDZyalpSSFQtSnh5N2NlcUpMaUNoM3FPZjVBeHBHOG4tQjZ3ZzlqYWlyYlNqRl9QamhiM1k1YmxOSnV5MjFyMzluNGtTWnFn?oc=5",
+   "title": "'Vụ ly hôn thế kỷ' tại Hàn Quốc khép lại với thỏa thuận 700 triệu USD",
+   "source": "Báo VietNamNet",
+   "country": "VN",
+   "published": "2026-12-24T07:24:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "b7bd7a43adc29ebd",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16WHpQOGVRNjZiNW0zWmxCdEFHZGlLam51TlRROTJMWi1DeVJ5dlEzUGJhWGt2dDd1RXdDN1hXcVhDU0RBU25MckZRMXNMeGlfSjJuX1lvemZGWWg0?oc=5",
+   "title": "【あすから】ヨンウ＆キム・ヒョンジン主演、AIが恋人になる時代のラブストーリー 韓国ドラマ『ラブフォビア～愛に臆病なあなたへ～』放送スタート＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T07:20:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "b7bd7a43adc29ebd",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "610188417c946735",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1RMnhHLVFYNFlWMWloWXh0M2YtUEFaem1odUtYelp4TGl0a2lnNl9BOHV5eDRNbDd1TFUybXdIVW12YTRRcFZMMS1ZSGdmbTBWN1l2dU0zNW5WWkZSY1Znam9lYklfVkM3VTJzUHQ2LUpua1dQSFZRMkFfMjg?oc=5",
+   "title": "S. Korea's per-store franchise sales post 1st fall in 5 years in 2025",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-24T07:17:15+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "610188417c946735",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "754bc58acc21d25b",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13SDVCQ1J4ZW9vMTluWGhVR241VHZtR2tyR2k1Vlh1M1UwbVRaeHJZX0FXV0hiMG9hUDZpbXppRzBGd3BSQUVnREdWdEc3a3BCMnRsV29IVTZySFFKQzkzbkxfYy1hYldm?oc=5",
+   "title": "未明の学生総会、夜中の国会前集会も 若者離れで韓国与党が窮地",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T07:15:47+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "754bc58acc21d25b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "d4b44ab329e69d57",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aWDNQckk2bDRfblREcDFHb3VYeXFBa2VVeDZiMzRrdmJfalkzbHExQTR1YVRDamlzczdPcWV2eGUzRlBpTjFMZ0ZMdkotR1VqeEswZ2s0Nkt3dTktYkdZb1ZLdldPUWk3S1Y5bQ?oc=5",
+   "title": "韓国株24日 続伸、SKハイニックスは小幅高 AI・半導体ファンドに大規模出資",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T06:54:31+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d257b0beec309027",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (일본 2)"
+  },
+  {
+   "id": "3a1868c19d34d1bd",
+   "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
+   "title": "SK chairman to pay ex-wife US$706 million in South Korea’s ‘divorce of the century’",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-24T06:50:56+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5963ac8cb65b9f0c",
+   "heat": 4.5,
+   "score": 3,
+   "reason": "3개 매체 · 2개국 보도 (중국 2, 미국 1)"
+  },
+  {
+   "id": "dca9d6ffed71ab57",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclJFYnZlMnFJODlaeE1iQzY5elM0R2RocG1oOUFueGhNNk81WTVvMFp3RzdnNFVzTk1PYWcxTmktTHlLX3B0TXkyNk94YzNmSko1UHhFcGxqVGs3UTktUmUydWRUQ01GREc3TldrUmhBQXhjNVpPUXpCdzFVOWFDdzk3ekVmRURycEVzUEppOXBXTUN0b016ZWxOR0h1LXEtd3AyWTBDRWE1bXVabDRYN1V0MHl6c0JCQ1BUZNIBvAFBVV95cUxNUHIyaVFqR2d5Uy1hOGhPa1BXWDJ2UUxsLWs5UDAyVTFPblJCbGpGeVU1UDM3enNoM0ZjZEZob21qTnBsU3VZQmtRakNSS3pPMUtRZjl6ZkN5MWR3WDV0SUF0WFR1NlF6amFIdEQ2UWlFX2RGbTZPQmVWakUyamRQeDJIVk1MOEludUNFWW5pS2NndjJMTU4yUzdINVRPSXg5U2dGdFg1bzM4RHJMd0tGODVXQjFtQlBFUURXZw?oc=5",
+   "title": "SK chairman to pay ex-wife US$706m in South Korea’s ‘divorce of the century’",
+   "source": "South China Morning Post",
+   "country": "CN",
+   "published": "2026-12-24T06:50:56+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5963ac8cb65b9f0c",
+   "heat": 4.5,
+   "score": 3,
+   "reason": "3개 매체 · 2개국 보도 (중국 2, 미국 1)"
+  },
+  {
+   "id": "89fa52057664b396",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBITzB4Qmw2QjF3ZHQ0RDkwQ2xQTjYyWDRQandPWEs1QVFrS2xuMjV1SDVmOWlOTGZLWFpfdHRIVDBIT0dYbm0xQ0t6WDFmV2xFZUFVQ3oyN2JzVW11b09XMUF3TVRsOHJ0S3BNbTB3?oc=5",
+   "title": "S.KOREA APPEALS COURT GIVES 2 YR 4 MONTHS JAIL TERM TO UNIFICATION CHURCH LEADER HAN HAK-JA IN POLITICAL INFLUENCE CASE - MEDIA",
+   "source": "CGTN",
+   "country": "CN",
+   "published": "2026-12-24T06:44:44+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "89fa52057664b396",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "7932294a563e46eb",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00TEFHbV9pZlFxclBkRTg4UEtyRlhvRl9SN0o2azh4bW0yaHNtTHc5UGJsR0x5TFUtdXJaMkNPQzE3dE5SYnN3MEoxOWNjWGpSaHJLLXRjMk1vbmhyVVpNWQ?oc=5",
+   "title": "日韩股市集体收涨，日经225指数涨0.7%",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-24T06:41:27+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "7932294a563e46eb",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "f221cda527be006b",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3cyaGwwUFNlM29yTGtiVjlJTnJIZlJva3FJNVRodjNmTnVjR0t0ckpITWxOVUJCYXhsNW83cTJMcWN5U1QyUVlqWnZZREdDYVg1djUtQU5JdnZvcU1EdXYxbjhqTXE5LVBPU2g1XzhlcmJWMS1WaWlmak9xVXpNTFVGR0VaNklkWDA4cQ?oc=5",
+   "title": "Loan delinquency rate for S. Korean self-employed tops 1 pct for 1st time",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-24T06:32:15+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "f221cda527be006b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "8f445c7b3df49810",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV1E3UXFvLUdNZ09ud2tNLUs1Y21lSTViZV9lckF3Nl9mN0djU3VYeS1pdTFMNXdsZEd3dmU1dDlGTGJLbzJvWjVpSFZvY3haTnpkdThXaklmcG4ya3drSEZmM3RnamIyTE9FbWZjZi1vdzZ5SVFhUUlYWHM4ZUNxempzdHZ6VWNVblMyVWNWWWtIN1lCa1IyUk9wZF84RTVnR3BTZUd5dllHQ1VUeWNZQjAyejdJU19keEw1TGQ3QzQ?oc=5",
+   "title": "\"Vụ ly hôn thế kỷ\" tại Hàn Quốc: Tỷ phú phải chia cho vợ cũ 706 triệu USD",
+   "source": "Báo Dân trí",
+   "country": "VN",
+   "published": "2026-12-24T06:17:58+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "4126780f084f724b",
+   "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/kim-arms-pipeline-putin/",
+   "title": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts",
+   "source": "Japan Times",
+   "country": "JP",
+   "published": "2026-12-24T05:56:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4126780f084f724b",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (일본 1, 미국 1)"
+  },
+  {
+   "id": "1786fed0ec735976",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94Wnd5eXRaVlVhRkEyRjZqTy1BT2g5Vm1VYW9zQ3FteTZOTlUwMVpoVG5nUWpVT3V6WjNlOW43X2xlYXZCRVRrTzcxOUthSW03aFBnSXByVW9IdGdOZXQ1YnByVElENU50V2pTbg?oc=5",
+   "title": "北朝鮮外務省、日本を「新軍国主義」と批判 安保政策巡る備忘録発表",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-24T05:19:29+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "north"
+   ],
+   "cluster": "1786fed0ec735976",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "5c4bb738569274b2",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SkxaTk05M0VnZU9FNG9weDBKbWc1SWlIRVlXNTZUNGlXbXNENE5FdXFpcnlGZUR6ejZrbURRSkJtbkQ0dDFGYy1mM1RoNVQzQjNfWWlGSlNxaVJybGtBag?oc=5",
+   "title": "韩国央行员工当众剃光头，抗议总部迁出首尔",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-24T04:49:53+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5c4bb738569274b2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "658b4e050566cf84",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2lLc2s2ZVlLaU5GdThxbDJJZ2hPcllRRDRKTVh2UDhfS0ZVUlBtUjJyNVpzUVZuS05uQm9wSnhvcUl0QnVBeEIwcUJQRGRocVZnRFJpdzN5LXhGUWlrblVsbmFLamtGRW92NzZVTHYxMUJUZXpuVkY2YWVzSWJSeEo5R3p6VWRSSkVIU19WdFFvSHZSQnRDSXhWU2NhRTRMejVybFBkODcyc1dycmhoTA?oc=5",
+   "title": "Nhà tài phiệt phải trả vợ cũ 706 triệu USD trong vụ ly hôn đắt nhất Hàn Quốc",
+   "source": "VnExpress",
+   "country": "VN",
+   "published": "2026-12-24T04:25:59+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "5659fb6055cfd839",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYTc4Ulo1NHpUY3FKQ1V2MTRRemZ6UDA3Qjl4bmpuaE5NVW8zYm1sNTNVanhaVzJXWDBWLS1xdktYdEZGV3B4VjBPREh2TkxtTlBzdXBfUzdwcDNuc1Vrc2VILU16a2c5SE1hS3haeTVWMkxJZnFGVjNvTFlZdXdXMQ?oc=5",
+   "title": "韓国旅行の入国手続き【2026年末・2027年版】e-Arrival Card一時停止とK-ETA免除延長を解説",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T04:23:06+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5659fb6055cfd839",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "c3bf8913f44034b7",
+   "url": "https://thanhnien.vn/toa-an-han-quoc-ra-phan-quyet-cuoi-cho-vu-chia-tai-san-the-ky-18526122410564197.htm",
+   "title": "Tòa án Hàn Quốc ra phán quyết cuối cho 'vụ chia tài sản thế kỷ'",
+   "source": "Thanh Niên Thế giới",
+   "country": "VN",
+   "published": "2026-12-24T04:16:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c3bf8913f44034b7",
+   "heat": 6.0,
+   "score": 4,
+   "reason": "6개 매체 · 1개국 보도 (베트남 7)"
+  },
+  {
+   "id": "abb03b790aaa9b5c",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45dDBHSXczbFp3cVJRRi00UEdPSXQwVWZEaDU5Qml6TzBOOU51elhld2tFNXZhN2pxbVlOanpHQkw4ZmUzRGVhVndPeW5TNEFEOXRQYzY3SG55cVFYQ3dGbUNLc0g2UXc?oc=5",
+   "title": "韓国「世紀の離婚訴訟」が決着 財産分与額1140億円で確定",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T04:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "abb03b790aaa9b5c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "5963ac8cb65b9f0c",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRC1BOGI3UUg2OXhCUmlGR3NUcWo4aFdwTnFuNUZFanlpejVtLTVjT0NwLWJRbmVKenBvVDFDSGphTVpjQTB3MFBjT1BLWVl1NW4yQ3JuZU05Q00wcjVGcmEwbXFRMW4yLWVGY0tMSERhZXNUNXNXR3FKN1pzWU1MdEZjOXBTeGpLYU1zdVZicVdUc25zbXR1dWV6NHdhYTZDRlo4U19MVkhRTDgzS2VVNWhPTEtLNzA?oc=5",
+   "title": "Ex-Wife of Korean Tycoon Gets $700 Million in Latest Tech Billionaire Divorce",
+   "source": "WSJ",
+   "country": "US",
+   "published": "2026-12-24T03:49:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5963ac8cb65b9f0c",
+   "heat": 4.5,
+   "score": 3,
+   "reason": "3개 매체 · 2개국 보도 (중국 2, 미국 1)"
+  },
+  {
+   "id": "223eb6e7de0c6a68",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VNzg4c1pQVGRQUllXRU9XSnNhMEhwR2JNV0QzcmprQVV0aEFpSVpqOFJLOFBVcDNzbzZjMXEydDhWcWdnOVFLUGREZFo3QjNPZEExUzBvT0RJSHVrellJSlFvbnNad0pL?oc=5",
+   "title": "フジ、ショート動画アプリが欧州・韓国に進出 開始1年半で世界81の国・地域、20言語に拡大（スポニチ）",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T03:30:45+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "223eb6e7de0c6a68",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "d3610b620810057d",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16azg3aDE3WGo5cVBtXzNFclFYbVNYa0V0OENIdTdLVWlXOVpVN0RqdU1yRW52bmhIZUthUFgtZWJPbktQejdQRGNqRUtsOVRUcm5Pa0t6akxWZGM?oc=5",
+   "title": "「ゆたかとみれい～２人と学ぶ！韓国語～」合同取材会オフィシャルレポ―ト",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T03:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d3610b620810057d",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "d93c4f40eab80d44",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uRUNoV0tlWGRRY0hacWFlakdaQVN2VDQxTkQzaVM0WkZWZDNiSjRzM1RQY0RxNUdJbi1pV1FMLVA3RXlpc2tGTEVIbGpIcUx4eWdid1QwS2tOZDhVWTctNmo2Yi05SkNh?oc=5",
+   "title": "「ゆたかとみれい～2人と学ぶ！韓国語～」合同取材会オフィシャルレポ―ト（共同通信PRワイヤー）",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-24T03:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d93c4f40eab80d44",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9564d6e7923195d7",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CajRsMWlaV1VDT2l5N0JjSTBvWTA5eVF1TEo0WWJiVlBqSmJmMTdJbWthenl5V1hjM2oyMkRzSnZOWEtDQ0JPN2lOalJJUkZxVkoyUkJQcjhNbmZz?oc=5",
+   "title": "チャ・スンウォン、元伝説の諜報員→町の洗車場経営者に キム・ドフンと共演の韓国ドラマ『引退要員＋管理チーム』U-NEXTで本国同時配信",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-24T03:00:00+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9564d6e7923195d7",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "d66bf75210e36161",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXFfNkVqQk4wc2l4ZGMzYi1DRld3VXZ1OWRzN1IwNm9LR0dDc1VHT191RVBtczd6aTNWdlRnUk85NUFmc25Wa3FxWG1iMEtrZGExWGZDLWp4aGd4QlJBRWx5TlNCa1g3cjJ4YXJIN2tJdjA4aklTWEtaM3JTX0huQnZ4MTAzdndOdVA5RQ?oc=5",
+   "title": "S. Korea's consumer sentiment falls for 3rd month in Dec",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-24T02:51:45+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "d66bf75210e36161",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3a32835d3571b2bc",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84cjk5MUFWRFFmQ24tY2gzLUF1WVZ4QWk1UDRnQ0FSLUw1eWNDRXNtMExwNjlJNHdtZlV2WXVXRXRycjRGUnEtVEJjZm9jRmlSSVdrX1dCY19ITzV4MWpudWxEUTk0OHVBaDJ1b0g2aW5NZzJMVlRzY1RrRTg?oc=5",
+   "title": "S. Korea's top court upholds ex-President Yoon's acquittal in free polling case",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-24T02:45:16+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "15be397160393d43",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (중국 3, 미국 1)"
+  },
+  {
+   "id": "60201fd04dae6d2b",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZX2sxWldVdFgyS1dfZVUyTG5FUUI3ZmpfUG1haTQ0LXAwWnBKR1R6RWNUN0ZLcTVSbUt3d0NnRzMyeTI3X1VLd2tWT1htYXlYLTZCZ25zQUVYVkdlbmswRA?oc=5",
+   "title": "韩国前总统尹锡悦涉嫌接受免费舆论调查服务案终审被判无罪",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-24T02:39:02+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "60201fd04dae6d2b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9569a8bc3a0cbc9a",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WSVFqS1VJR0U1MUJOckJWVkFMWl9rM0FfMllxZUc1R21EZDdWTmoyYUtCTVVsdkxuVG0zV0s1dWJnSVNnZnN6SlMtRnVDWGdubGtXTHRiOVJRUGIyS0VldXpWYXN4U0ZMRTA0ekFoejA3Sng5Qjd4TQ?oc=5",
+   "title": "韩国前总统尹锡悦涉嫌违反《政治资金法》案终审被判无罪",
+   "source": "央视网",
+   "country": "CN",
+   "published": "2026-12-24T02:25:04+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9569a8bc3a0cbc9a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "401908d6d92af2a9",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWhEVHhNUHRqa3lVSEt1X3ZxbEpQbFVVWVpkTXZBT2N2M1Z6a1FZUnhfUU5fMGNDYWl1Q1YyVzJ1T1h4R0pDb1NFSFhVT2lkdUhIVXpmN2FPWmlOM2hQZi1YdTZhOG9MZVJPMjFwWlo3cVVQcmxhR0tGMWVld0l2WElCZ251Zw?oc=5",
+   "title": "Urgent: South Korea's top court acquits ex-president Yoon in free opinion poll services case",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-24T02:24:45+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "15be397160393d43",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (중국 3, 미국 1)"
+  },
+  {
+   "id": "15be397160393d43",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nYnM0WGZoUlNQLW1EVWdMVmZOTlJGVXNjdHdfbU5GMWpNRU5zT1pnanVuWkR1Mkc1bGVINHl0WTl5aW9KNnRRM3lncnM2YllYdG1zU1VxOEhaUm1VU2llTUl6TlFTMTNEWXhISGtsR0FPTjk3UV9qY2FkNzg?oc=5",
+   "title": "Flash: South Korea's top court acquits ex-president Yoon in free opinion poll services case",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-24T02:14:30+00:00",
+   "collected": "2026-12-25T01:57:51+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "15be397160393d43",
+   "heat": 3.5,
+   "score": 3,
+   "reason": "2개 매체 · 2개국 보도 (중국 3, 미국 1)"
+  },
   {
    "id": "1eebbd9b193f4afe",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVNiaXVqdFhYLTFwRUpJRGtwbE1wSGFaQ0FnVDRFa0ZNLVZGa19VTkJjd1ROdVN3NVV1QkdDNkJXMW9sTHA1NnA1aTdRWXFnU2NSNWtrR1JRSkJsZGZyZEdmY0psUExNSV9iNzBBa2N2VnRnMl9qRjVDVzQtMmRGS3ZBdDZhZUxkSjIzV2MwU1h5MTNLdzQwVXdNZjEzTHBOUUY5bWN5SHNabVBfbUotdGVnVQ?oc=5",
@@ -401,10 +1586,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "78f7c52f0309c737",
+   "cluster": "b4915b5700acc04c",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 6)"
+   "reason": "1개 매체 · 1개국 보도 (중국 3)"
   },
   {
    "id": "b1f57af28d712608",
@@ -527,10 +1712,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "78f7c52f0309c737",
+   "cluster": "b4915b5700acc04c",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 6)"
+   "reason": "1개 매체 · 1개국 보도 (중국 3)"
   },
   {
    "id": "057514bccc6bfa13",
@@ -692,7 +1877,7 @@
    "cluster": "78f7c52f0309c737",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 6)"
+   "reason": "1개 매체 · 1개국 보도 (중국 3)"
   },
   {
    "id": "311686ff685fed47",
@@ -932,10 +2117,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "78f7c52f0309c737",
+   "cluster": "b4915b5700acc04c",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 6)"
+   "reason": "1개 매체 · 1개국 보도 (중국 3)"
   },
   {
    "id": "e7e222e4bc5f2b04",
@@ -1115,7 +2300,7 @@
    "cluster": "78f7c52f0309c737",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 6)"
+   "reason": "1개 매체 · 1개국 보도 (중국 3)"
   },
   {
    "id": "d025546bd5d5dcbb",
@@ -1205,7 +2390,7 @@
    "cluster": "78f7c52f0309c737",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (중국 6)"
+   "reason": "1개 매체 · 1개국 보도 (중국 3)"
   },
   {
    "id": "c26e8e9a7b31d652",
@@ -1503,7 +2688,7 @@
    "cluster": "d257b0beec309027",
    "heat": 1.0,
    "score": 1,
-   "reason": "단독 보도"
+   "reason": "1개 매체 · 1개국 보도 (일본 2)"
   },
   {
    "id": "8a25cb4c21cf3d1c",
@@ -5001,10 +6186,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "1a828b217d48f643",
-   "heat": 3.5,
-   "score": 3,
-   "reason": "2개 매체 · 2개국 보도 (일본 1, 중국 1)"
+   "cluster": "a4033f30575fad2f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "1d369986230c96d8",
@@ -5559,10 +6744,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "c5fb7fae8a00cbe1",
-   "heat": 4.5,
+   "cluster": "de0cf58413ba21ca",
+   "heat": 3.5,
    "score": 3,
-   "reason": "3개 매체 · 2개국 보도 (일본 2, 중국 1)"
+   "reason": "2개 매체 · 2개국 보도 (일본 1, 중국 1)"
   },
   {
    "id": "496afa68a04fb026",
@@ -5868,10 +7053,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "c5fb7fae8a00cbe1",
-   "heat": 4.5,
+   "cluster": "de0cf58413ba21ca",
+   "heat": 3.5,
    "score": 3,
-   "reason": "3개 매체 · 2개국 보도 (일본 2, 중국 1)"
+   "reason": "2개 매체 · 2개국 보도 (일본 1, 중국 1)"
   },
   {
    "id": "41cc53c3aba426a2",
@@ -6087,10 +7272,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "f4aa2a47f3a659d2",
-   "heat": 3.0,
-   "score": 3,
-   "reason": "3개 매체 · 1개국 보도 (중국 3)"
+   "cluster": "8bbb7f080d7fa474",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "064ae458f794d42a",

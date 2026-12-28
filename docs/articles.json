@@ -1,6 +1,422 @@
 {
- "updated": "2026-12-27T01:04:41+00:00",
+ "updated": "2026-12-28T01:46:53+00:00",
  "articles": [
+  {
+   "id": "64dd14884102257b",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83LWpQZVJOVGZxbGVZbl9EUnpHUm1FelZraUx3dHd6N2xocXlTWVRoTEU5VkVVS0hEazZVOU4wZm9oTnJuemgybGlaVzZvOF9XeGJXU2s3cG92WGJJVDlxNGZPS2pEWWs?oc=5",
+   "title": "僧侶が恋愛相談、ダンス音楽で極楽往生 韓国で「ヒップ仏教」ブーム",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-28T01:15:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "64dd14884102257b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "af5ed21f1fa199d9",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBieTA4V2V4QkZPUXgtMW1peERjUV9oWXIxNENPeXFFc2hQYUVubndFZFBNcmkxODR1N2xwRVpiT2tsN01JU0pURDNxek9ndmU3MW5lNzRialVRZS1ZUDgzblBxV01KM2c?oc=5",
+   "title": "推しは「イケメン僧侶」 悩める韓国の若者が山寺で気づいたこと",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-28T01:00:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "af5ed21f1fa199d9",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "b5a6c474c86dac21",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DdTcyYkdyanhBTGIxQV9QajF3ajM2WDJFb1lqNG1QZHVOVGk4aWI3ZGREblZjUmdyZXR1a2t4SXNidXJ1NnFjci1aNzlRbkxoNno2Z3pfdVQzejRSSE10Yy02M2x6aG5Ucmc?oc=5",
+   "title": "ＣＲＡＶＩＡ[6573]：韓国ボーイズグループ「TIOT」 名古屋のFMラジオ局「ZIP-FM」レギュラー出演決定のお知らせ 2026年12月28日(適時開示) ：日経会社情報DIGITAL",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-28T01:00:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "b5a6c474c86dac21",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "940100b2075d2388",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10R05pY1otY05XV2wzaUpQbTh0SGZGcXpIbnZ4MkxqVC14eDZkd0hGZk9jaXNCNXowU2lIN2E0QkNkLXl4Ulp4RTdtOVNWTlhPbEFOVUFKYVBGQzNkNFhVR0ZnQ1M1LU5EVHc?oc=5",
+   "title": "成都直飞韩国济州岛航线明年2月6日首航",
+   "source": "人民网－四川频道",
+   "country": "CN",
+   "published": "2026-12-28T00:19:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "940100b2075d2388",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "dc8087e6d9424ae3",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaktCSV82UzZ3b1B6Sjd3T3F0MTFOUDRKVjdyZ3E4a1AwMUNNajY3cDF5dG1EUU12OU1RVlNzWnFmYi1WOWVJdXVZSzRRbzlONWVsOW12LTJqNTVBMFJTUzhUSkJ6aWlKTkpYbnA2WWVLY0dyNGxmWDNZcTVYazRPQk9qcjJVUWJqTnJNREZGWnI?oc=5",
+   "title": "Bóng đá Nhật Bản, Hàn Quốc, Malaysia rời châu Á?",
+   "source": "Báo Tuổi Trẻ",
+   "country": "VN",
+   "published": "2026-12-27T23:49:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5fcd11457ee30246",
+   "heat": 3.0,
+   "score": 3,
+   "reason": "3개 매체 · 1개국 보도 (베트남 3)"
+  },
+  {
+   "id": "43edade3fc10ebc6",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYnZ6VERPelY1eGF0d2cxOXdGRlhZMXpzSjA4MzRHbjJKd3VjdVBjOHp6T3NGM25ESThlSlNVLUUxa3ZvQzhnNDNIcVBIX3dOM1FiYi1EWFRjcGhTNVhCb3hoWWJQbGNYMEx6T004SmY1NldKd1RINHdESU5mRjJFZFdWZk9YbEZ0blVDT3ZCUnI5R2pFZkdRWV90ZFdmcVFMWVRPOUJTNXoxMFptQ2FVallhelY3SUV4TjAxRGZCZmc4bUJaUERKSkp5WQ?oc=5",
+   "title": "Người điều hành hai nhà máy là công nhân trở về sau 6 năm đi Hàn Quốc",
+   "source": "Báo Dân trí",
+   "country": "VN",
+   "published": "2026-12-27T23:00:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5fcd11457ee30246",
+   "heat": 3.0,
+   "score": 3,
+   "reason": "3개 매체 · 1개국 보도 (베트남 3)"
+  },
+  {
+   "id": "ede470aab85c9042",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01amxFWEpyVFNQQXNUQVBLOU81bUtfT2g3bFVVUzR2dDFIRE1iV3hudWFQV2NFNGY2bjlrWlZJY295Wk9DbTYxTkhJVXpRNno1Z0JiZjlJVHhDNTNwcG41RnlkLXZhdGZDRXlHUWdMdFlONTNSbE5acg?oc=5",
+   "title": "东观军情｜韩国宣布建造核潜艇 背后有何深谋算？",
+   "source": "央视网",
+   "country": "CN",
+   "published": "2026-12-27T20:40:19+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ede470aab85c9042",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "a1984908955deec5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wVTZXZmh1Y2w4Ri1LanFxLXVfWWxjZkJSLXptSXVvbV9WaVhqWjNYX2kwdVF6aVUwaEpBRnIxbHFZQUp2eVYwaU5QOGwyTFpIcjNVcng0TUxTQ1lBYzREWTMtbW1ZUWl2SmdKMEhKRXRqaUpWN2c?oc=5",
+   "title": "徳島：海・空路新たな形模索 南海フェリー撤退表明／韓国定期便運休へ：地域ニュース",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-27T20:00:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a1984908955deec5",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "4b973d9fbefff9df",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kcGdTYkF6aW9JQUYxMFlxQTZIZ21CZUFIQ3U0dlBvWDY3WFFQWUVSd203MlIyeVlCQXN0VHliY1FsSlpZTDRuVUp5eEhHc3ppMndTVVcxQldRX09TaV9BYk5JLTBXM1pM?oc=5",
+   "title": "韓国：韓国の大法院長弾劾訴追 中高生、大規模デモ",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-27T17:01:12+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4b973d9fbefff9df",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "01b7abd98993718b",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJUmRZb01tQkVsSFYwbzhLbUdyMFIyd3dJVDdNOFdjVEFmaXBEMEtlbzh3aXdxcDhKQTlJVFZqa19LV3c2UTM1XzJSQW1aM0dJc3lJMFlsUmR0bkhWX0hMVThSOFQ3TWhBa0dVdg?oc=5",
+   "title": "韓国を「好き」が「嫌い」上回る 欧州への好意低下、郵送世論調査",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-27T17:00:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "01b7abd98993718b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "4c88d3269b2027f5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NenlkZ0hCRHUzLTF5ZEluRjN1VXZDS2ZTUks0M0V0UFBBeHdjRVdWUl9LSTdRQjVEN2V1ZFlFTG9NSGl6R2U1RmVKQ1lRQkhxaXBrbURJVHFIUXNXd0I3amJ3?oc=5",
+   "title": "GT Voice: S.Korea’s memory chip advances bode well for regional cooperation",
+   "source": "Global Times",
+   "country": "CN",
+   "published": "2026-12-27T14:09:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4c88d3269b2027f5",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "0834c312fc0e3bb1",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5abEMtcElVd1VETUZnM1ZjNHk1anlqNWFOTXVHbndGU2pRZFkyRzdORUZvYnFINUhIOERRR0xZbFpORDRKOVFfUGVwU09zUVoyM2JBSld2Z1dyVmE4NFdFYVNSanZaN0FWNldoUFVmb3Q?oc=5",
+   "title": "「アナウンサー史上１番可愛いですよね」テレ朝・田原萌々アナ、もこもこコートにピンクマフラー＆ニット帽姿で韓国満喫",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-27T11:49:06+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "0834c312fc0e3bb1",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "4cc9815210c276b2",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCOTNaRDg5WDBZLTJEeEV1MW02QzUtQ1c4dmNmT1piVlhoT0txLVVPa1FmVzBndzA0TzgtRmRaUEhMQ1djd3FPQTVxNklySnFmQjRIY2pzLVF0YXljM3ZROXZjcjlvSzg?oc=5",
+   "title": "最高裁長官の弾劾に反対、韓国で中高生らもデモ 「三権分立を守る」",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-27T11:30:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "4cc9815210c276b2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "0092efb7e8893146",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxbjNEdW9OUmJ1bTRsUFRBLTB6amZ0Um1xUEVpQk1jejF6dGVxelllYWUxZ2lCbm1VT1IzS2xaX3F6eF9mZ0JIUktFalhYcEN2T1FUNzRsUmhoRktaM0stUA?oc=5",
+   "title": "寒潮席卷日韩两国：北海道暴雪致550趟列车停运；首尔体感温度低至零下20.8℃，有人脸上贴暖宝宝抗寒",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-27T11:10:02+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "0092efb7e8893146",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "2bdeeb96a59b1db5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZG9BdGNvcURqRnhOc29HNWtFWU00SmhrTnkzRF9Kd2YzVkpwMHFsSDRLczhUczB5WFkxSHFBeDFiQzhOQlpVRUVVZk1LNUdzVlNPQi1ESi04bUtTUTNjNmw2VGJUb2Vnbl8yRA?oc=5",
+   "title": "韓国の中高生「教科書の三権分立守れ」 弾劾訴追に抗議デモ",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-27T11:09:54+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "2bdeeb96a59b1db5",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "a17f786ace8ccb50",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFpiZEQ0Z3ZieG9tWVdtWGV4ZU44V0NIRDk5M3Q2RzRNamgxNy1iTjlUMG1WdEpBYkNjbzItOWwza3lCdVZSNG9KQkxpeFRjYng2blJrb2pvZFR4a1A2Qkd5eFpKb0IyeFc5SjZydmpnc1NYNll4Rk4zc0JnQ3VaLWdtQldSNmtvZFhuWGpZR0doQnQ2VEhGNlJJWjJPMnJNYVpQUHE2YjJqZmVtMVdqVXJpNmt4OXZ1VkE?oc=5",
+   "title": "Speaking Korean at home was no big deal, until rescuers in Alaska needed her",
+   "source": "The Washington Post",
+   "country": "US",
+   "published": "2026-12-27T11:01:43+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a17f786ace8ccb50",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "7aeda31825853c32",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5paGR2Q2I2SWJQWTRUVDJ1WkJ0Y2sxYWRHeHotN0lFd1NJazVOTWc0TzBEdHJ3ZU5sbld5V3oyMnFWbTBJeHhQRVFMcFZVNk9XZjY0VFcxdXR2c2JvcUszbElFT2JORHE3?oc=5",
+   "title": "「司法の独立守れ」 韓国の大法院長弾劾で中高生が大規模デモ",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-27T10:05:44+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "7aeda31825853c32",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "7690e1a1acda02cf",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pUGtoOHpmdDQ0Qi1yWXJ5MmNvSXY5SzNhWWZMRmxHV3d0REpHSFhyYVJKbElvd1JHQVVBaHppdmdodFpPSFItNWo5SGg5VDdfaU83LUZ3REtNbXZ4?oc=5",
+   "title": "【あすから】豊川悦司＆常盤貴子の名作『愛していると言ってくれ』リメイク作品 韓国ドラマ『愛していると言ってくれ』放送スタート＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-27T08:10:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "7690e1a1acda02cf",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "086f2ff6715f477a",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZ3RPLWZFUEJzYlVhZGhUaVcybWY3VEc1YmdkQjFrODRqWVpaT0xyb24ySGMwZVZ6RDk5WGF1T2NuM19IeWZJWTN6blkwdHpjMUx6Sm9Wd0hhWEVZ?oc=5",
+   "title": "【あすから】ソン・ジュンギが一発逆転を狙う…新たな人生ゲーム 韓国ドラマ『財閥家の末息子～Reborn Rich～』放送スタート＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-27T07:50:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "086f2ff6715f477a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "971c10f796729faa",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SY0plNEtUWE1hR0VScjNjV3Bxd0lxM1VNZlJ4YjRZZmR2NFcyUU5IZjlWcDdXcnBiWE9sZTBQNmgycmJuRWpxX1VWT0ZNbGxKcFhkQllhRUJ6RzZoYkZiYQ?oc=5",
+   "title": "科研成果被Anthropic偷了？韩国首尔大学一教授宣布停用Claude",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-27T06:20:22+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "971c10f796729faa",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9a7755a9c9a57d09",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OXdBSV9ycHBiSlVSN1lUQ1BfMlVsSFFvQWp3VzBvd29wbTV1RUh6S25RMGFsUWxWXzFhcFRsRmJxSzJURkpPb0hMNUpjSng0TkNyWjBIUTd1LTRFQy1tOENNRW1vRC1oV3lVcEF5RnY?oc=5",
+   "title": "「何きっかけで仲良くなったのー？」あいみょん、大人気アイドルと韓国満喫！「すっげえ楽しそう」「もう最高です！！」",
+   "source": "読売新聞",
+   "country": "JP",
+   "published": "2026-12-27T06:18:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9a7755a9c9a57d09",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "5fcd11457ee30246",
+   "url": "https://thanhnien.vn/gia-ret-bao-trum-dong-bac-a-seoul-co-nhiet-do-cam-nhan-20-do-c-185261227113519947.htm",
+   "title": "Giá rét bao trùm Đông Bắc Á, Seoul có nhiệt độ cảm nhận -20 độ C",
+   "source": "Thanh Niên Thế giới",
+   "country": "VN",
+   "published": "2026-12-27T04:39:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5fcd11457ee30246",
+   "heat": 3.0,
+   "score": 3,
+   "reason": "3개 매체 · 1개국 보도 (베트남 3)"
+  },
+  {
+   "id": "ce457123bfaee6b8",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTcm9xeW5SdEJCREhVdW5mWC04NlpKcTZlX1czQ1hLTVpFV2dadDRudWJfUnppS2k5dlNFR1lNN1VNOGJBNkRWZnlzVmQtQ0NoXzVGdmdGSDBzdW1rQ1NXUl9vN3hwanlD?oc=5",
+   "title": "松岡昌宏 来日で再会した韓国人気アイドルの人柄を絶賛「相変わらずいい子」 日韓文化の違いに感慨（スポニチ）",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-27T04:05:12+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ce457123bfaee6b8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "e2d25720dbeb07fb",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnpwUUlhNGpLUjdkdC1QY0w2OU1hcVZtTTVUS0FOSWs5ei1IU3d5N0ZEX0JfQUtqa0NVZ21tNXNzbHl1bDdCN2Z2VUNJMUc1VzNCNDhkMjBvbkktVzJENWJPRGQxOHpiekt4Y1FKMjRaZDdrYzE1bHdlZjRZVUVCV1Q1bXkxTE1ybUZQQlF4MVFZWTBDT2lIMEhHOF9nNnJNMFhPUXhLTXp2NHBJNWl6aFZnMA?oc=5",
+   "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2026-12-27T03:32:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "e2d25720dbeb07fb",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "50f8c3eb9097e833",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xOEt3ZU1aSFZtSE9IbHNRLUZXMFhuM1VGeEdqSmNvZkhYdm9lYnZZV0NJS0l4S0JydmVLdGdXMmU2RDJpWWw5bXVrR1RKdGJaaWk2djdKY01zYnFqNTlBRA?oc=5",
+   "title": "韩国飞大连航班降落时因大风复飞，目击者称机身发生明显偏移，轮胎与跑道摩擦出白烟，亲历者：有小孩被吓哭，落地后大家都鼓掌庆祝",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-27T02:56:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "50f8c3eb9097e833",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "cb0de44cfe19e003",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iYWQtTkw1NzhQWXl4QUFzUUZBLWdwN2hpa09hMHZrcTQ5T2xMdHhOWS0tSG9kdFBTMU1JcGlSWHRvZFROaVFWeU1LY1NNZmNXN3BfdFM5WU5JdWk2aDFZcU9QT3NhRXM?oc=5",
+   "title": "合併後の課題、解決のヒント探りに 韓国市議がさいたま市視察 [埼玉県]",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-27T02:15:00+00:00",
+   "collected": "2026-12-28T01:46:53+00:00",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cb0de44cfe19e003",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
   {
    "id": "20b6e08197007f62",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Um1fSndHWFNscndOc2lfV1gyUzJneGtqSTZ1cmU1Z2hsWmcwSUF0MVpfOFQwMmUwUFhJb0pfZjZ0ZTRETmJoYjNhWUxCVnI1azRkOTBXSEp1c3VaTk5tSUJrTm5HOTI0?oc=5",
@@ -86,10 +502,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "6fb54a68d8ce2232",
+   "cluster": "664628a6f6af13c7",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (미국 5)"
+   "reason": "1개 매체 · 1개국 보도 (미국 3)"
   },
   {
    "id": "6abacafe4bbbc357",
@@ -1733,10 +2149,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "6fb54a68d8ce2232",
+   "cluster": "664628a6f6af13c7",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (미국 5)",
+   "reason": "1개 매체 · 1개국 보도 (미국 3)",
    "title_ko": "전영석, Nvh Korea Inc: 프로필 및 약력",
    "mode": "free"
   },
@@ -4247,10 +4663,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "5263b02a5c8bc652",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (미국 2)"
+   "cluster": "16e934a46c3b0a08",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "d257b0beec309027",
@@ -4628,10 +5044,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "a775811c1e9513ad",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (미국 2)"
+   "cluster": "495a33ce9bf24dff",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "c7429f517efe8867",
@@ -4646,10 +5062,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "e7a6c51f9de4e996",
-   "heat": 6.0,
-   "score": 4,
-   "reason": "3개 매체 · 3개국 보도 (일본 1, 베트남 1, 중국 1)"
+   "cluster": "c7429f517efe8867",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "dbedd3c84dba59d3",
@@ -5429,10 +5845,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "6fb54a68d8ce2232",
+   "cluster": "664628a6f6af13c7",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (미국 5)"
+   "reason": "1개 매체 · 1개국 보도 (미국 3)"
   },
   {
    "id": "55f62da96062d754",
@@ -5843,10 +6259,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "0a9b3ff8db2f1e85",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (일본 2)"
+   "cluster": "af4bc47df8dfe0b6",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "58d4492d83db1a19",
@@ -6065,10 +6481,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "e7a6c51f9de4e996",
-   "heat": 6.0,
-   "score": 4,
-   "reason": "3개 매체 · 3개국 보도 (일본 1, 베트남 1, 중국 1)"
+   "cluster": "1c2b2d1d1855ab8a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "be8ceec01a2260a8",

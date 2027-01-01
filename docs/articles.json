@@ -1,6 +1,835 @@
 {
- "updated": "2026-12-31T02:00:20+00:00",
+ "updated": "2027-01-01T02:17:21+00:00",
  "articles": [
+  {
+   "id": "ba0334fca42e620b",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXhUdFBFQ1FYRWR1NUxzNXpyQnFoWmFNbkh2NElPclUwdEVwZjVaLVlzbVkxVFlFSmJnV1Vnc05iaWM0eGNyUFRXSlRoamxudUxublpSYUFBTkN6ak9nVjI3TmFHVERTcklMbmc1UzRMN2d3eC0tZEk3Ny05cUFjQnR1MHhxbTAzRHprWVYzc3ByQ2NoYmxwRA?oc=5",
+   "title": "Esport Hàn Quốc dính bê bối, Bộ trưởng phải vào cuộc",
+   "source": "Báo Tuổi Trẻ",
+   "country": "VN",
+   "published": "2027-01-01T02:08:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국 e스포츠가 스캔들에 연루됐고, 장관도 개입해야 했다",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ba0334fca42e620b",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "a6ef52416ac38cb5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUVqU2NWMTBpejRzR2dmN0VUOWNFdDVPamo0TU5YaHduOEF0bG1zazg1cmZ2MWkxQ1poRnppRXAta2Z0bEtHSmNQWHFmN3hhZEtLSWsxVFRKRnJrYU9YQVA5d19XVmJkbnlCRWZST0lDbEFzM3c4MjktOTc5RVdRNWU0QXQ1NGZTUEtwSjhEejdxODBMRjduTE1qTQ?oc=5",
+   "title": "South Korea’s Exports Hit Record in 2026 on Chip Boom",
+   "source": "WSJ",
+   "country": "US",
+   "published": "2027-01-01T01:55:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "2026년 한국 수출, 칩붐으로 역대 최고 기록 달성",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "a6ef52416ac38cb5",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "96e9e36bc4705bdd",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3RuX2J3MHhtby1WTXBDSDRPRnhCZ291ZzZQREVzczRWR0F6SEE5SEFoRFFyTmVLWjZOV2xjbWwzLU9kZ3VTZEZjNVNEYkJ0M2tmWTgxOTd5VXd6OFJLWXI1bEtOenpzaU8tWVcyc1NaV2pSUlg5bGp4c3BpMnNwNXFVYjdXZ3IxaTVGdUV3eTE3VUJTTkFnRHhkTGtJQ0JEU1FTdV9aelExNG45dEV4MU9B?oc=5",
+   "title": "South Korea Exports Rise for 19th Month on Historic Chip Boom",
+   "source": "Bloomberg.com",
+   "country": "US",
+   "published": "2027-01-01T00:30:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국 수출, 역사적인 칩 호황으로 19개월째 증가",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "96e9e36bc4705bdd",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "6898501225309480",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObVNpb1ZuSGJyVTZqOTJ6dFp0bnE3eVVRN1FoZzN4a0xDWTJpQU85bkVYVFhIVjBKVV9qMUlydjdIV1JIVlJrbDlld3NIR09QZnFJU1JIT2Q3OHBoNmQ0bFkzcHBZUy1pV19XaUdVMWdkM3BETFFsaThnRjJHUXNkdzdWV09OMEhwS1E?oc=5",
+   "title": "Shipper Hàn Quốc khổ vì những chung cư nhà giàu",
+   "source": "VnExpress",
+   "country": "VN",
+   "published": "2026-12-31T23:16:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국 화주들은 부자 아파트 때문에 어려움을 겪고 있다",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "6898501225309480",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "107d15cbcf28e41e",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTG5xN082d0JKMk53UGYyaHZOUUh3WU44eWRHeWZfTzNpWElFcGIzTTV4VkJtb2NLYUpyUjYyVHFzNkUwLXpuQ1phOXVLYUF1WTFGb01aV1A2cE91Mmo2WUdfVVgtUmw0d3V1Y1kyVUJoR3JfakQzcXpSb2FUQmNkY2E3aEYzZlRZZnIza21kTlk0SzRzUHc?oc=5",
+   "title": "Năm 2026 – điểm sáng trong bức tranh kinh tế Hàn Quốc",
+   "source": "VOV.VN",
+   "country": "VN",
+   "published": "2026-12-31T23:10:58+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "2026년 – 한국 경제 상황의 밝은 점",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "107d15cbcf28e41e",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ea84151f7b96fd96",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFdrclEyRWxyaHFQS1U4MWVJVmtQZUswQ1BLSXBBRmI5Sndmd2g2ZllObFRneFJ5dzdjdjZEdDVTREQ4czI5NXp6ejg3MFJyLURNRlhvT1pjc0hRSTlaeVVZZm0yeHRYS3NONkVubzNHekJxZWU3VDNIMERHRHNnTW9RQkdTNnpNSm4tY3V5RFRFc3RLaklBNHp3QjZuUDlQNEtsM3lSS2xsdw?oc=5",
+   "title": "Cô gái Bắc Ninh bán bánh mì giữa thủ đô Seoul, có ngày thu 40 triệu đồng",
+   "source": "Báo VietNamNet",
+   "country": "VN",
+   "published": "2026-12-31T23:00:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "박닌(Bac Ninh) 소녀는 수도 서울에서 빵을 팔아 어느 날 4천만 VND를 벌었습니다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ea84151f7b96fd96",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "bce155321cc80096",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwMzV5dmpXOERDeTNTbDlJS3REYWhscTFEZUNWcFlqVkpvLTBNWGg5ZVp6ajFMeFhkMHpmOEpKUGVtTVgwQi1OSGVpU2NyNWQzY0pJLVY3eExOS0QxYTdXTVpzTDI2SEZ3?oc=5",
+   "title": "【歴史の記憶 第1回WBC奇跡の夜♯1】王監督は審判と、イチローは韓国応援団と“一触即発”4強絶望的（スポニチ）",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-31T22:00:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "【역사의 기억 제1회 WBC 기적의 밤♯1】왕 감독은 심판과 이치로는 한국 응원단과 “일촉 즉발”",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "bce155321cc80096",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9fa08117dcc1ca29",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNR05MSzJzYVNxdE1Uek9EU25Cd1VreVh4QjVJclYwMmJjbXNxRWhhN21VZkh4eFpUbjFzMEFMc2NIWFVYZFRiTVNIX2lBX2Y3d2dUenN2cjllUi1Q?oc=5",
+   "title": "（世界の推し活：１）会いに行き、見つめたのは自分 韓国、山寺の人気僧侶「花スニム」",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T20:00:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "(세계의 추억활 : 1) 만나러 가서 바라본 것은 자신 한국, 야마데라의 인기 스님 “꽃수님”",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9fa08117dcc1ca29",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "50f60cde6395a8f5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16ek1ZYTJTbjJZR1ZPLTZTNWhBWlcwVUhOUkJWMDNpdkZGNjlEeGF4RnR4YkJHeW9SQnVudWVDSjNYMXN3X0RUREp2amxkZ0RwWlI5cFZiT0RHTmtHNWVmVnRjZnpnbVhJVlZETg?oc=5",
+   "title": "日韓経済共同体「ビジネス上の不便減らす」 大韓商工会議所副会長",
+   "source": "日本経済新聞",
+   "country": "JP",
+   "published": "2026-12-31T20:00:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한일경제공동체 “비즈니스상의 불편감소” 대한상공회의소 부회장",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "50f60cde6395a8f5",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "f8690bc4d0ca6dba",
+   "url": "https://thanhnien.vn/chau-a-ruc-ro-phao-hoa-don-nam-2027-ong-tap-can-binh-gui-thong-diep-185270101000836319.htm",
+   "title": "Châu Á rực rỡ pháo hoa đón năm 2027, ông Tập Cận Bình gửi thông điệp",
+   "source": "Thanh Niên Thế giới",
+   "country": "VN",
+   "published": "2026-12-31T17:16:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "2027년을 맞이하여 아시아는 불꽃으로 빛난다, 시진핑 주석이 보낸 메시지",
+   "summary": [
+    "일본과 한국을 거쳐 중국, 싱가포르, 말레이시아에 이르기까지 화려한 불꽃놀이와 전통 문화 활동이 아시아의 2027년 새해를 맞이하는 분위기를 밝게 밝혔습니다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "f8690bc4d0ca6dba",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "42e9c5f3fbf5230f",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52a0NhTDVwXzNieUhGMm53WGt6OW83THk2TFh2UWFuaWplUkJPOElVV1NiRm9MV3U0MnRBVENFWHJrTkFfWXVydUlnMVNtWWJ5ZG5nUElDTC1uVk1MV2M5bg?oc=5",
+   "title": "韩国总统李在明开会时突然反应过来：我都不知道今天是2026年最后一天，还以为明天要上班呢",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-31T15:38:16+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "이재명 대통령은 회의 도중 갑자기 이렇게 말했다. 오늘이 2026년의 마지막 날인 줄도 몰랐다. 내일 출근해야 할 줄 알았다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "42e9c5f3fbf5230f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ea7a033c19a8aa3f",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdHJzLUhXTkMyRmxTUWtaOEVYYXlLdVBocEE0YUpKZ3ZVdl9UOFVMSnV1SlVyNlNxdUd5S3ktVWdJeElvWEsteldSR0dVbjA3LTlrdjM5SUVreUdfOU16LXpoY3ZONUwzWUJqMFNzT2pHLVlCVFZNNkFUbkJ1QVFnTVNJcmVSNjFCa2hMTVZvYlh2cVlkb1pvVUE0b0VCVjc1TkZMX25Hc0JfeDc5XzRhRlBHeTVKVl95TFRWZ210RTcyX20tc19Ud2FsNmN1VXVHMjdN?oc=5",
+   "title": "Cơ thủ billiards 3 băng kiếm tiền nhiều nhất 2026: Thần đồng Hàn Quốc gây sốc, Việt Nam thì sao?",
+   "source": "Báo Thanh Niên",
+   "country": "VN",
+   "published": "2026-12-31T15:13:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "3밴드 당구선수, 2026년 가장 많은 돈 벌어 : 한국 신동 충격적, 베트남은 어떨까?",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ea7a033c19a8aa3f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "cd6ddfe5e779a3be",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1VkOERDdVdtU09KLW9TQTlVRnplUjM0VElhV2xfa1djQUp3bXBXZnlWOTFYaVNweVpKT3NiRnZNbXU2Snc5Z1hnNkpVc2NCbEFkWXFremJPdHVjbkxUR05HVm1jcG9mbUp6QmctNkcxak42UjFQX1VaZ2FKNnJwWkJUY3BVbVRrWnAzQnI3ZHVsSGpRdkZCMlNRcTgtQXA1bE55WmZTMS00RTMyU0FvX0tHNA?oc=5",
+   "title": "Dưới bóng điện hạ và The Odyssey tạo cú hích phòng vé Hàn Quốc năm 2026",
+   "source": "Báo Tuổi Trẻ",
+   "country": "VN",
+   "published": "2026-12-31T14:20:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "<전하의 그림자>와 <오디세이>가 2026년 한국 박스오피스에 돌풍을 일으키고 있다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cd6ddfe5e779a3be",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3c778fe2a494e538",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KS0VLZ0FvTFJmLTh6aHYzOVVXdzRVYk9xNlFUT2Vaem5PaFBxdFpORnNlaTJMZGVmelY0Q2tOOFJTR2ktMzE0czFZTUNza0tIZXA2UjlkY1lHOTZDT2V2X0pmT0U0dk5Bcjl3OEJpT2oxdWUxUDllVjJOMzdRRDg?oc=5",
+   "title": "韩国1月起取消汽油价格上限",
+   "source": "新华网",
+   "country": "CN",
+   "published": "2026-12-31T13:30:37+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국, 1월부터 휘발유 가격 상한제 인상",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3c778fe2a494e538",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "26312afb37795b6c",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3d3YVFIbUZCTmM5SjdUMnJIeEQxTXNuNFJJUGtFbGdJMmlOTFE0R3RndE5qVWJQdWJwYmZyUHAxWXExVlkyeEY4V3BxYzJ3U0E4ZUVuN2V5SmgzS2ZKNEcyakd0TG9jWGVnSm1heGV4NERTMm5RNVR3WEdvM1ZjVjd6d1dZeGRK?oc=5",
+   "title": "Birds and beaches coated after oil spill off South Korean coast",
+   "source": "CNN",
+   "country": "US",
+   "published": "2026-12-31T11:52:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국 해안에서 기름 유출 후 새와 해변이 코팅됨",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "26312afb37795b6c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "a995a7edc2e05914",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XckxuSXBLX25yNFg1VE51WC1KRC1kNnhjMnlzbW00ajhKam1WcnZHQldhdjQxQ0FXSzIydDNQakVkazdXUUZCRVZObDdTUnFURGZWdUJsSmtlbXpQRks3a3dvUEYzRGtoQ3Z3dGh4QjFOY2VXNW5TWG9mbVo?oc=5",
+   "title": "Asia Album: Hanbok-clad tourists enjoy snow at Seoul's Gyeongbokgung Palace",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-31T11:30:15+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "아시아 앨범: 한복을 입은 관광객들이 서울 경복궁에서 눈을 즐기고 있다",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1155ac66824fb4e8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (중국 2)"
+  },
+  {
+   "id": "395900f229d54a9f",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSYWNwVEdsRzQ1aWRzQ2F5Q09HcmRlSnQteEdlWW5LU1RHb0R2UTJJdkdXdi1rU3FWZHlwVGpPY0pWajB5Q3dKTEZibVY0dE1mMW9iZVc4YVRMNnM?oc=5",
+   "title": "【AppsFlyer パフォーマンスインデックス - 2026 Edition】『SKYFLAG』が日本・韓国エリアのiOS／Androidで、2020年から毎年連続ランクイン！",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T10:59:09+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "【AppsFlyer 퍼포먼스 인덱스 - 2026 Edition】『SKYFLAG』가 일본・한국 에리어의 iOS/Android로, 2020년부터 매년 연속 랭크 인!",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "395900f229d54a9f",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9ede7986514e8484",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVpkMFFsbjcxR252c1FLSjRkM1dvWkVLbnktZlhXdHZPSFZvZnJyMnFrYW1SUGhkMVVSZHhMR2FQYXpuLWF4Qk15Q242ZUZnZWxvUGM5Vm11QTN6dG9pNG04NFN3ZmhhN253cEFJdEJaV0NtQzJjcW9IWGc1UEhZZjdwb2hmb3VNRGllMUNBM3J5alRRbXhqeUl2WS1lNFYySHpIclZPTGRtc3h4dFFBaHBtTQ?oc=5",
+   "title": "Cambodia Detains North Korean National Over Alleged $1.2 Billion Crypto Fraud",
+   "source": "wsj.com",
+   "country": "US",
+   "published": "2026-12-31T10:41:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "캄보디아, 12억 달러 규모의 암호화폐 사기 혐의로 북한 주민 구금",
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "e46f3dd9fcdf11d0",
+   "heat": 6.5,
+   "score": 4,
+   "reason": "5개 매체 · 2개국 보도 (중국 3, 미국 2)"
+  },
+  {
+   "id": "3120d2bd828278a3",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85d3ZpZHBmbU9ibjFxYmdsTWU2a1hBTzNIMVd0dHE5TFZia0FDc3BoM0xYc0xkRmd6ajNSNjN2cDhNY0p6c201NDNNWW9XQURxNjlOSUQzREJ1czVHcHZ5TVhTb3pSTHE4?oc=5",
+   "title": "海口⇌清州航线开通 海南自贸港拓宽面向韩国客源通道",
+   "source": "中国新闻网",
+   "country": "CN",
+   "published": "2026-12-31T10:14:42+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "하이커우⇌칭저우 노선 개통, 하이난 자유무역항, 한국 관광객 유치 채널 확대",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3120d2bd828278a3",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "65c513edb7a6fa98",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZzJyalY2ZTBpZEV3dkp5TWRfOUk1RVhCc3ZHcEl5YTFnX3VrcGNIRlY3eF8wdnladDRpYjhlSkpjeGU1a3IzLWhEam1rU29GU0F4RUhaanBXb0xBZWU5Rw?oc=5",
+   "title": "尹锡悦夫妇“监狱理财”受质疑，入狱后收到约25.9亿韩元（约合人民币1295万），尹锡悦已提取586次；韩国已修订相关法规",
+   "source": "ThePaper.cn",
+   "country": "CN",
+   "published": "2026-12-31T09:36:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "Yin Xiyue와 그의 아내의 '교도소 재정 관리'에 대한 의문이 제기되었습니다. 이들은 투옥된 뒤 약 25억9000만원(약 1295만원)을 받았다. Yin Xiyue는 586회 출금했습니다. 한국은 관련 규정을 개정했습니다",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "65c513edb7a6fa98",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ff5de03d46cdb10d",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGZSQm5OWXFUMnFvX1BycnlUSm9NRTU1QlM3R1h0YWFfVGw5Q2FVLVhIUU9EcG5scU9yeVU0czFBQVE3c3dvSGJZZGJwRGF5d0k1YjhLVUQwUTRNUEwtWUJBNTNuYzNqZHZUUV9MSnJCeDRPd0d1YmFPZ0FJSUkxSmc4a2E2MThTY19YRWwyUklNM0lxajBPbkln?oc=5",
+   "title": "North Korean Accused of Scamming Americans Is Arrested",
+   "source": "WSJ",
+   "country": "US",
+   "published": "2026-12-31T09:29:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "미국인 사기 혐의로 기소된 북한인 체포",
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "e46f3dd9fcdf11d0",
+   "heat": 6.5,
+   "score": 4,
+   "reason": "5개 매체 · 2개국 보도 (중국 3, 미국 2)"
+  },
+  {
+   "id": "a883f1c021e5a79b",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDBsekp4NW1DSG9GTWFCWjhIdjhLZ19WYXlidlFDZXFtVXk0OXI0NUJVU2ZQSmd0V05hS2Z4WTFCbFFhME9nZVJ3bmR0UnJrVDhiYVdyUEVoM01Ma1NDalpEQnZweF9SN3BFRnByZGZ3cE4wd2tkNlpqQnZmUVhkZnFjc3FpUXpmT3VZenY4bW16UmdiWm02Yg?oc=5",
+   "title": "Nhật Bản, Hàn Quốc, Triều Tiên đón năm mới",
+   "source": "Báo Dân trí",
+   "country": "VN",
+   "published": "2026-12-31T09:28:26+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "일본, 한국, 북한이 새해를 맞이합니다.",
+   "mode": "free",
+   "korea": [
+    "south",
+    "north"
+   ],
+   "cluster": "78b6ffb4f0c827ef",
+   "heat": 4.5,
+   "score": 3,
+   "reason": "3개 매체 · 2개국 보도 (일본 2, 베트남 1)"
+  },
+  {
+   "id": "1b8be832ec546311",
+   "url": "https://e.vnexpress.net/news/news/education/south-korea-plans-work-visa-route-for-foreign-stem-graduates-as-70-of-foreign-graduates-leave-5162320.html",
+   "title": "South Korea plans work visa route for foreign STEM graduates as 70% of foreign graduates leave",
+   "source": "VnExpress International",
+   "country": "VN",
+   "published": "2026-12-31T09:28:23+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국은 외국인 졸업생의 70%가 떠나면서 외국인 STEM 졸업생을 위한 취업 비자 경로를 계획하고 있습니다.",
+   "summary": [
+    "한국은 국내에 체류하는 외국인 졸업생 중 약 3분의 1만이 취업 자격을 취득함에 따라 외국인 과학 및 공학 졸업생을 제조업 및 기타 인력 부족 분야의 숙련된 직업으로 이동시키기 위한 새로운 비자 경로를 계획하고 있습니다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1b8be832ec546311",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ba9019973e4112fa",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCYnVjWEJoQjdOY0FzbUhpMGI0bDJucFBuSC1tR08tRXlZRk8zcENlMnhsRUlySXVNYzVRYjZKem90OE5FT2dJRUd5dnhQTmYtXy1UR2xDY3FOSXczTDdid3NMQUFwZXZrWDBnRnBtS2J0blRi?oc=5",
+   "title": "妊娠中のイ･ボミさん、夫の韓国人俳優とエコー写真＆ベビー服手に笑顔｢かわいい赤ちゃん天使｣",
+   "source": "朝日・日刊スポーツ",
+   "country": "JP",
+   "published": "2026-12-31T08:55:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "임신한 이보미 씨, 남편 한국인 배우와 에코사진 & 아기 옷에 미소 '귀여운 아기 천사'",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ba9019973e4112fa",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "9cca60f74b7e4624",
+   "url": "https://e.vnexpress.net/news/news/education/fewer-than-1-in-5-international-graduates-land-a-job-in-south-korea-even-as-student-numbers-hit-record-high-5161906.html",
+   "title": "Fewer than 1 in 5 international graduates land a job in South Korea even as student numbers hit record high",
+   "source": "VnExpress International",
+   "country": "VN",
+   "published": "2026-12-31T08:26:15+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "학생 수가 사상 최고치를 기록했음에도 불구하고 해외 졸업생 5명 중 1명 미만이 한국에 취업합니다.",
+   "summary": [
+    "정부 자료에 따르면 2025년 한국 대학을 졸업한 유학생 중 절반 이상이 연말까지 유효한 비자가 없었고, 5명 중 1명 미만이 그곳에서 일자리를 얻은 것으로 나타났다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "9cca60f74b7e4624",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "cef0716f2002b5c2",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2hIdGppd1pDeEFwaXpBaFl0UDFONU5PdFlFN0VvbW4wNTRLWFFxUnFjZ3BmcG9IUG5NLUtRV2VLZTRXQmVMaVRYcWwzTVpMVTlsRmdRYmZYTWN2V3lCc3pKQVk3UFd4eWI3ODNPdTR5SU5PM0FPYmpvU25pWDduZjBwMm4xWUlPcEJ3TmdfeHFsY1FqYUJSUnliSFlyTW9nU1Z3c3BybG8wcWdRV0ltQzVJZw?oc=5",
+   "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
+   "source": "Bloomberg",
+   "country": "US",
+   "published": "2026-12-31T08:20:27+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국, 원화 급등으로 3분기 기록적인 달러 매입",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "cef0716f2002b5c2",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "1155ac66824fb4e8",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WRGZOcmtJNHFxR1c0NllVX2JjcnNURmZhaXBOUnJfSngxSTQzQTdHZlpuZG82Rmo1eFVrVVROUmlISzdUZVlNeFRXZ29XdlRFanNLZ0Z3b2hwOS1hSEtoWlpRdk5VRW1qYm0wMWQxNlhxRTZkUk9HOEJZcw?oc=5",
+   "title": "Tourists pose for photos amid snowfall at Gyeongbokgung Palace in Seoul",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-31T08:10:04+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "폭설이 내린 서울 경복궁에서 관광객들이 사진을 찍고 있다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "1155ac66824fb4e8",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "1개 매체 · 1개국 보도 (중국 2)"
+  },
+  {
+   "id": "03a2119b13c1ec67",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aazJNRml5dlRQZmNmTnNvcGFPLTZzNmRQYXhYbkh3SHdlU1MzalU3b2tRUlBTVmxIQUxRQm5acmFzM1JzWjVRWlFoeVhhMHJfR21KWjBYOFo2VEFH?oc=5",
+   "title": "【あすから】“ミステリアスなイケメン”ヨン・ウジン＆“記憶を失った”キム・セジョンのロマンティックラブコメ 韓国ドラマ『君の歌を聴かせて』放送スタート＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T07:50:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "【내일부터】“신비한 꽃미남” 영우진&“기억을 잃었다” 김세정의 로맨틱 러브 코미디",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "03a2119b13c1ec67",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "c27ef7aa726869f0",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fN19ORTd6cEtLNDhpODE2Y1c2Qmhxc1JBb3gtWEtiVVl1WFo3dmxQRFFYaUt6WlhvUlJaMXg3TUZTR0NnTkY5ZnBNQk1nR2d3Wk5JLXp3cnhTajVNSkUtVll3?oc=5",
+   "title": "South Korea to invest at least $6.76b to set up frontier AI model developer",
+   "source": "Global Times",
+   "country": "CN",
+   "published": "2026-12-31T07:48:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국, 최첨단 AI 모델 개발자 설립을 위해 최소 67억 6천만 달러 투자",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c27ef7aa726869f0",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "e36a66f996b5668c",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkeEJOdWhjbklSNU5nYndPNUJkVWt2d3VUVk1HVW43NmM2SXhpYnhuekFLZTJDek10M0dQZmE3ZHp6YW1aNUNyWlplOFJmeFE1YV9rZXJza05WcUhB?oc=5",
+   "title": "【あすから】『9時から6時』コ・ス、死者を見ることができる“人情派詐欺師”に 韓国ドラマ『ミッシング～彼らがいた～』一挙放送＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T07:30:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "[내일부터] '9시부터 6시' 코스, 죽은 자를 볼 수 있는 '인정파 사기꾼'에 한국 드라마 '미싱~ 그들이 있었다~' 일거방송 <캐스트·소식>",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "e36a66f996b5668c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "7bccfbed49511a63",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OMmpzLXN0RHAzNmNPS3dWMDF4TzFwSXNVb2xjWTNiZWwxMG5uWUNvbG9DaVMyUHhoZlBxdThzblZjcDBwb3ZHTUU0M3RFd3lwVDJBYlFuVVZmOTVa?oc=5",
+   "title": "【あす】ド・ギョンスの時代劇初挑戦作品、第1話先行放送 韓国ドラマ『100日の郎君様』＜キャスト・あらすじ＞",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T07:20:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "【내일】 도경수의 시대극 첫 도전 작품, 제1화 선행 방송 한국 드라마 「100일의 로군님」",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "7bccfbed49511a63",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "c5f0f526fe5d6a2a",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379921/foreign-tourists-craving-seouls-bakeries-whips-us35-million-windfall",
+   "title": "Foreign tourists’ craving for Seoul’s bakeries whips up US$35 million windfall",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-31T07:06:11+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "서울 빵집 찾는 외국인 관광객, 3500만달러 횡재",
+   "summary": [
+    "성수의 트렌디한 빵집부터 명동의 약국, 동네 작은 상점까지, 외국인 관광객들의 지출이 서울 전역으로 확산되면서 한국 수도의 일상적인 상업 지구가 점점 더 인기 있는 여행지로 변모하고 있습니다. 이러한 변화는 급격한 상승으로 반영됩니다."
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "c5f0f526fe5d6a2a",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "02c7822c573f7d8e",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tNC1lSGQ3MTlMeVdYTG4xSDUtQTYxaGdhcGdRUXJlQkk2RGhMX0REOUlQZmU1Qko5ZWg4Z2dUU2lZLXhjcFRHdXliX2RwVUNfakdzR0FMX3FiZVVD?oc=5",
+   "title": "あの頃も今も、何度でもハマる韓国ドラマ！ 「冬ソナ」「チャングム」「宮」ほか、2026年ABEMA韓ドラ視聴者が再び見返した懐かしの名作20選",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T06:45:03+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "그 무렵도 지금도, 몇 번이라도 빠지는 한국 드라마! '겨울소나', '장금', '궁' 외, 2026년 ABEMA 한드라 시청자가 다시 보았던 그리운 명작 20선",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "02c7822c573f7d8e",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "372c89ec23e987eb",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zdGMxcnNObGtsdGJvXzdQX3U2U2huQlNTRHZsc1pONVV0U1dPeEgtZzc3djJpMGpMUEYzdHNtY0ZZVU4xMjNrcHhxajByN2NoLVRkU29NcmtvcWc?oc=5",
+   "title": "【bemyfriends】NE-YOの韓国訪問を機に ー コンテンツ・音楽・ファンダムをつなぐグループのバリューチェーンを本格始動",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T06:09:42+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "【bemyfriends】NE-YO의 한국 방문을 계기",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "372c89ec23e987eb",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "00c258ab89550ff1",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379902/cambodia-arrests-north-korean-over-us12-billion-cryptocurrency-fraud",
+   "title": "Cambodia arrests North Korean over US$1.2 billion cryptocurrency fraud",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-31T05:35:32+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "캄보디아, 12억 달러 규모의 암호화폐 사기 혐의로 북한인 체포",
+   "summary": [
+    "캄보디아는 미화 12억 달러 이상의 암호화폐 거래와 관련된 자금세탁 및 온라인 사기 혐의로 북한 국적자를 구금했다고 프놈펜 지방 법원이 밝혔습니다. 동강력(25세)은 비트코인 ​​세탁과 사용자를 포함한 다양한 범죄 혐의로 체포됐다."
+   ],
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "e46f3dd9fcdf11d0",
+   "heat": 6.5,
+   "score": 4,
+   "reason": "5개 매체 · 2개국 보도 (중국 3, 미국 2)"
+  },
+  {
+   "id": "5bfa4513d656d4ad",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pZW8zMEMtd296eFRTWFA3dnNFTVdtYXgwbzd3elcyd0Q2c2VqbF9hUDctbTZmeGVUNEZfdTc2MmZBdE5kdFZYbWZwUnFfdk53dWNJN3dnRlJtcHB6RmNTTlNnakhxaG9ObExqYmVPWXc2RFJING01b05Vdm0?oc=5",
+   "title": "S. Korea's November tax revenue falls on lower VAT despite strong year-to-date growth",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-31T05:11:45+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국 11월 세수는 전년 대비 높은 성장률에도 불구하고 부가가치세 감소로 감소",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "5bfa4513d656d4ad",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "90f7030766b95d8e",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajg0SUJYOE9weG9GeTkyaUVQamxWVDB1Z2l5MWp2b2wyZnR2b04zWUF6UFFncTRUTkctOWFfX0YxWnFWWWlYV0lWbm5mV0RkZmhOcVBzZHVNS3BtZGQwTThCQkpDZHZQczhCTHFhbjB3cGpNU0J4d2FvRzlPOG1SZFJCUTQ3aXg5SGQtMDhTX1NLTzIzeFhjQ3Bvc2RLM2JXVC10b2hUUTZTRXRMM0Fn?oc=5",
+   "title": "Triều Tiên coi quan hệ với Trung Quốc và Nga là trụ cột đối ngoại 2027",
+   "source": "VOV.VN",
+   "country": "VN",
+   "published": "2026-12-31T04:52:49+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "북한은 중국, 러시아와의 관계를 2027년 대외정책의 핵심으로 보고 있다.",
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "90f7030766b95d8e",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "0d63bdef50c03273",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNb3J6S0VZclJNbFBnXzJrLW43c2xZYVQ1UWloR3hPWEtIUnItRHhUTGxidkZ2Y0N1bkpuRVlYRVAzUHBOWlFWQlh1RXppb01fXzgySUtXX0h3UE5UN1hjZ1RERHpiNlVkQTc1QnNBV3pGQ3JOS3RDUlNBclN0UlVISmJYa292NFdSeDNVQzlvVUh5TXFMY0NPX3hfcGpQcVo3UmdJYUJmZlpzcFk2dGJZbkdXM213Z2cxaF9xWDlCMGhfSmZkNHhoYkVYNXFwbnpUQWwyVGdtSGwtUC00YlJLa1Z5VTRfNmw2NHp0M0gyUzcwMXhGekpEWEt0VlN4T0NLYnc?oc=5",
+   "title": "North Korean leader Kim Jong-un condemns US strike on Cuba as ‘barbaric’, but boasts of ‘good feelings’ for US President Donald Trump",
+   "source": "South China Morning Post",
+   "country": "CN",
+   "published": "2026-12-31T04:22:41+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "김정은 북한 국무위원장이 미국의 쿠바 공격을 '야만적'이라고 비난하면서도 도널드 트럼프 미국 대통령에 대해서는 '좋은 감정'을 자랑했다.",
+   "mode": "free",
+   "korea": [
+    "north"
+   ],
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
+   "score": 5,
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
+  },
+  {
+   "id": "2b40405ec51cb532",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjNYMGRWZ1AyWjN6Qi1reVBfb0lJVFdnVFg4SU9xbmJVSWZxVGpnVHlkSllIaXhXTDQtc2FCRjJ2cU9WRzhfakZOWjBIcFlQYzZucThiejNtYWlsV2lucGpUcVNTaDNDdm9rMGRTZWR2R21RaHFja1FGcDlCVjRwTw?oc=5",
+   "title": "Honda dừng bán ôtô ở Hàn Quốc sau 23 năm",
+   "source": "VnExpress",
+   "country": "VN",
+   "published": "2026-12-31T03:46:35+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "혼다, 23년만에 국내 판매 중단",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "2b40405ec51cb532",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ee531937c3f449af",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1pSTFR5Ri1YN3JDOFlvODNCNjI5Q2poR0VmYlk2Z3R1c19CZF9ydjhJb052VUp0cWVLNmxsYjlDdFdwTC1MUFNGNmNVMmtPS3k4LWhJMldoR0V5cDJKeVg1RVN4MXRfMjFCWGJaWmJZcl9zUzNTbFhScTMwTFlPSmdvck1GcG1RWEw0VQ?oc=5",
+   "title": "S. Korea's consumer inflation hits 3-year high in 2026 amid Middle East conflict",
+   "source": "Xinhua",
+   "country": "CN",
+   "published": "2026-12-31T03:45:45+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "중동 갈등 속에 2026년 한국 소비자물가 3년 만에 최고치 기록",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ee531937c3f449af",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "ccbd495ef30eb810",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SQmJfZmtPY0tJN3VXQzFNeGM2eTdlbUhjOGdoVkl2aV8zSU02cjY4V1FRMzVPQmRUajRFVWNzRHVOQzcxOUFZd1FjZDFUbHJXS2hMSkFLbVhwREV6?oc=5",
+   "title": "コ・ユンジョン＆キム・ジェウォン、ユン・ギョンホ＆チェ・デフンら、2026年を盛り上げた韓国俳優たち",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-31T03:30:02+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "고윤정&김재원, 윤경호&최대훈 등, 2026년을 북돋운 한국 배우들",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "ccbd495ef30eb810",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "e1b0bb3a2ca87c83",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkUzaGFib0JsVUNQdFhmb2FrV204bWl1dFVwRk5lNWhRdFljT3Jla2tBWE1mZHJpSmpPd1lMaHVZQnlfQlZjc280Sm9fWmphVUk1Tk1FbjBtaVJSOUZ1dkF3SmNrMmNveFo4S0dmRWNBUU5iY0xOVUdId0xzcmlRZ1hkUWhDN3c3M0E4Y3k0bnRsR3hyUjdGWUxrNkptbU5oRnVvXy1HRk1IZU9Db1BGNlJuc1lSOTRhVVA0?oc=5",
+   "title": "Báo Hàn Quốc ca ngợi thành tựu của HLV Kim Sang Sik trong năm 2026",
+   "source": "Báo Dân trí",
+   "country": "VN",
+   "published": "2026-12-31T03:16:08+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "한국 신문은 김상식 감독의 2026년 성과를 칭찬했다.",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "2eb8d29269d0e763",
+   "heat": 2.0,
+   "score": 2,
+   "reason": "2개 매체 · 1개국 보도 (베트남 3)"
+  },
+  {
+   "id": "107b2a867d71b33c",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12YURha3N6cnpXdnJ5LUVYVmU0Qk91NjdYbVVna0ZWQWFMSTk2YThnOVE1cTVJSjJkTjZzZXc3MUxzY2o0TGJ0Rlg3bHFWRzFDMk51azZJQ3pvRWxKR2g5R1ppQkN5Rkk3?oc=5",
+   "title": "おとなの週末：コンビニでも買える本格エスニックから、韓国発のスイーツやドリンクまで！ おと週Webスタッフ2人が語る2026年グルメトレンド［後編］",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-12-31T03:00:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "어른의 주말：편의점에서도 살 수 있는 본격 에스닉으로부터, 한국발의 디저트나 음료까지! 지난 주 Web 스탭 2명이 말하는 2026년 음식 트렌드[후편]",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "107b2a867d71b33c",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "6d96ea8e558631e3",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfTXVjSnJETmhNWXJTRWdXNDV3eXYyLURuMDlON2Qyb0YxMnhFY0M5bHFHYkNrX3hWNFF2c0dDTnpNTVZCUjNIdmpnWnBxLVJMRThxa2FoRDlxMmFNWjcwTEFabjdBcEJP?oc=5",
+   "title": "澳门昊骏东超赛季主场收官力战韩国劲旅--大湾区频道",
+   "source": "人民网",
+   "country": "CN",
+   "published": "2026-12-31T02:53:00+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "마카오 하오준(Macau Haojun)은 홈에서 한국 팀을 상대로 동부 슈퍼리그 시즌을 마감합니다. 그레이터 베이 지역 채널",
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "6d96ea8e558631e3",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
+  {
+   "id": "3d65e3beb6c018b5",
+   "url": "https://www.scmp.com/week-asia/people/article/3379858/why-are-south-korean-students-protesting-against-another-president",
+   "title": "Why are South Korean students protesting against another president?",
+   "source": "SCMP Asia",
+   "country": "CN",
+   "published": "2026-12-31T02:00:45+00:00",
+   "collected": "2027-01-01T02:17:21+00:00",
+   "title_ko": "왜 한국 학생들은 다른 대통령에 반대하는가?",
+   "summary": [
+    "2년 전, 박승민은 단기 계엄령 선포를 두고 당시 윤석열 대통령의 해임을 지지한 많은 한국인 중 한 명이었다. 지난 주, 23세의 이 청년은 윤 총장 축출에 일조한 바로 그 정당에 반대하는 학생들을 응원했습니다. “2년 전, w"
+   ],
+   "mode": "free",
+   "korea": [
+    "south"
+   ],
+   "cluster": "3d65e3beb6c018b5",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
+  },
   {
    "id": "31f446ba13334187",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fcFFNUXUzdHZCeFZzMk16UV9laUlBT3NYQUhhcU9ORUt3NTFEQ3BJbDVnMnB6ZVVvbHVoeV80ZEVKSDFaakwxaE1tVW1KbDhWSVRqckhneGVzNWQ2VmdNRF95RHY1eW5feU9tNw?oc=5",
@@ -74,7 +903,7 @@
    "cluster": "2eb8d29269d0e763",
    "heat": 2.0,
    "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (베트남 2)"
+   "reason": "2개 매체 · 1개국 보도 (베트남 3)"
   },
   {
    "id": "8e6906699a3f002e",
@@ -626,10 +1455,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "06d600258a041693",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
+   "score": 5,
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "167ee2591ca942d2",
@@ -644,10 +1473,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "c3d2380fb3c10767",
-   "heat": 8.0,
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
    "score": 5,
-   "reason": "5개 매체 · 3개국 보도 (미국 2, 베트남 2, 일본 1)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "dc9efd9b8d9c6e45",
@@ -832,10 +1661,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "c3d2380fb3c10767",
-   "heat": 8.0,
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
    "score": 5,
-   "reason": "5개 매체 · 3개국 보도 (미국 2, 베트남 2, 일본 1)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "aef3e2acd5a596c1",
@@ -850,10 +1679,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "c3d2380fb3c10767",
-   "heat": 8.0,
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
    "score": 5,
-   "reason": "5개 매체 · 3개국 보도 (미국 2, 베트남 2, 일본 1)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "3c0523512dc096fe",
@@ -869,9 +1698,9 @@
     "south"
    ],
    "cluster": "e46f3dd9fcdf11d0",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (중국 2)"
+   "heat": 6.5,
+   "score": 4,
+   "reason": "5개 매체 · 2개국 보도 (중국 3, 미국 2)"
   },
   {
    "id": "22ab8617e12f3a07",
@@ -889,10 +1718,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "c3d2380fb3c10767",
-   "heat": 8.0,
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
    "score": 5,
-   "reason": "5개 매체 · 3개국 보도 (미국 2, 베트남 2, 일본 1)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "5976dcacf45e8dd7",
@@ -943,10 +1772,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "c3d2380fb3c10767",
-   "heat": 8.0,
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
    "score": 5,
-   "reason": "5개 매체 · 3개국 보도 (미국 2, 베트남 2, 일본 1)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "95d6f94a3313a177",
@@ -1018,10 +1847,10 @@
    "korea": [
     "north"
    ],
-   "cluster": "a8b43f18bb9e959c",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "1cae1cf2219bcd99",
+   "heat": 15.5,
+   "score": 5,
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "74a097d82397b212",
@@ -1057,7 +1886,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)"
+   "reason": "4개 매체 · 1개국 보도 (일본 9)"
   },
   {
    "id": "d0b4a64f32a10a0f",
@@ -1108,10 +1937,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "4117308de3bf5aeb",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "7aeda31825853c32",
+   "heat": 4.0,
+   "score": 3,
+   "reason": "4개 매체 · 1개국 보도 (일본 9)"
   },
   {
    "id": "38dd74a1c6e2d877",
@@ -1235,9 +2064,9 @@
     "south"
    ],
    "cluster": "e46f3dd9fcdf11d0",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (중국 2)"
+   "heat": 6.5,
+   "score": 4,
+   "reason": "5개 매체 · 2개국 보도 (중국 3, 미국 2)"
   },
   {
    "id": "fd1cf989d22b340f",
@@ -1271,9 +2100,9 @@
     "south"
    ],
    "cluster": "78b6ffb4f0c827ef",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (일본 2)"
+   "heat": 4.5,
+   "score": 3,
+   "reason": "3개 매체 · 2개국 보도 (일본 2, 베트남 1)"
   },
   {
    "id": "668ee257ffb670f0",
@@ -1348,7 +2177,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)"
+   "reason": "4개 매체 · 1개국 보도 (일본 9)"
   },
   {
    "id": "edc013a67315e4ed",
@@ -1460,7 +2289,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)"
+   "reason": "4개 매체 · 1개국 보도 (일본 9)"
   },
   {
    "id": "a672a5da7fb8e38a",
@@ -1499,7 +2328,7 @@
    "cluster": "2eb8d29269d0e763",
    "heat": 2.0,
    "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (베트남 2)"
+   "reason": "2개 매체 · 1개국 보도 (베트남 3)"
   },
   {
    "id": "e8d236adb5bc4c0a",
@@ -1643,10 +2472,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "53033ff34ae5296c",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
+   "score": 5,
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "26c3e477fa2f8a82",
@@ -1679,10 +2508,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "609321e96552c723",
@@ -1830,9 +2659,9 @@
     "south"
    ],
    "cluster": "78b6ffb4f0c827ef",
-   "heat": 2.0,
-   "score": 2,
-   "reason": "2개 매체 · 1개국 보도 (일본 2)"
+   "heat": 4.5,
+   "score": 3,
+   "reason": "3개 매체 · 2개국 보도 (일본 2, 베트남 1)"
   },
   {
    "id": "91da5866c645c33b",
@@ -2048,7 +2877,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)"
+   "reason": "4개 매체 · 1개국 보도 (일본 9)"
   },
   {
    "id": "8305eee131eaf346",
@@ -2117,10 +2946,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "945381b72a5ad65d",
@@ -2136,9 +2965,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "28af6a56d41a2e9a",
@@ -2484,9 +3313,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "64dd14884102257b",
@@ -2607,10 +3436,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)",
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)",
    "title_ko": "둥관 군사정세 │ 한국이 핵잠수함 건조를 발표한 깊은 계획은 무엇인가?",
    "mode": "free"
   },
@@ -2646,7 +3475,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)",
+   "reason": "4개 매체 · 1개국 보도 (일본 9)",
    "title_ko": "한국 : 한국의 대법원장 탄핵소추 중고생, 대규모 시위",
    "mode": "free"
   },
@@ -2718,7 +3547,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)",
+   "reason": "4개 매체 · 1개국 보도 (일본 9)",
    "title_ko": "대법원 장관의 탄핵에 반대, 한국에서 중고생들도 시위 '3권 분립을 지킨다'",
    "mode": "free"
   },
@@ -2754,7 +3583,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)",
+   "reason": "4개 매체 · 1개국 보도 (일본 9)",
    "title_ko": "한국 중고생 “교과서의 3권 분립 지켜라” 탄핵소추에 항의 시위",
    "mode": "free"
   },
@@ -2790,7 +3619,7 @@
    "cluster": "7aeda31825853c32",
    "heat": 4.0,
    "score": 3,
-   "reason": "4개 매체 · 1개국 보도 (일본 8)",
+   "reason": "4개 매체 · 1개국 보도 (일본 9)",
    "title_ko": "「사법의 독립 지켜라」 한국의 대법원 장탄핵에서 중고생이 대규모 시위",
    "mode": "free"
   },
@@ -3041,10 +3870,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "a82b929045785e50",
+   "cluster": "dbedac08f11407d1",
    "heat": 1.0,
    "score": 1,
-   "reason": "1개 매체 · 1개국 보도 (미국 2)"
+   "reason": "단독 보도"
   },
   {
    "id": "6abacafe4bbbc357",
@@ -3167,10 +3996,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "43d366018da59add",
-   "heat": 1.0,
-   "score": 1,
-   "reason": "단독 보도"
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
+   "score": 5,
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "5b11c077b396127d",
@@ -3203,10 +4032,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "4b5baf2c2c19518f",
@@ -3239,10 +4068,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "7482390f151ea764",
@@ -3384,9 +4213,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "f396a9d5d5195792",
@@ -3401,10 +4230,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "9682cafc492535af",
@@ -3423,9 +4252,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "5be3367674dfac81",
@@ -3440,10 +4269,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "3ac15a8a58218021",
@@ -3458,10 +4287,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "1b25526a38c4ed7f",
@@ -3477,9 +4306,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "ad98ca9f55db5c69",
@@ -3533,10 +4362,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "3bda1066ae6c7fc8",
-   "heat": 13.5,
+   "cluster": "123765456fc234a6",
+   "heat": 14.5,
    "score": 5,
-   "reason": "9개 매체 · 4개국 보도 (중국 7, 일본 1, 베트남 1, 미국 1)"
+   "reason": "10개 매체 · 4개국 보도 (중국 8, 일본 1, 베트남 1, 미국 1)"
   },
   {
    "id": "eb389caf598c29b4",
@@ -3573,9 +4402,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "475e327104bc3c6e",
@@ -3723,9 +4552,9 @@
     "north"
    ],
    "cluster": "1cae1cf2219bcd99",
-   "heat": 9.0,
+   "heat": 15.5,
    "score": 5,
-   "reason": "6개 매체 · 3개국 보도 (베트남 3, 중국 2, 일본 2)"
+   "reason": "11개 매체 · 4개국 보도 (베트남 6, 중국 4, 일본 3, 미국 2)"
   },
   {
    "id": "8de7233a40145b9c",
@@ -4347,10 +5176,10 @@
    "korea": [
     "south"
    ],
-   "cluster": "15be397160393d43",
-   "heat": 13.0,
-   "score": 5,
-   "reason": "10개 매체 · 3개국 보도 (중국 7, 일본 5, 베트남 2)"
+   "cluster": "765a3a4e6021045d",
+   "heat": 1.0,
+   "score": 1,
+   "reason": "단독 보도"
   },
   {
    "id": "1c7fcf2e58b372c7",
